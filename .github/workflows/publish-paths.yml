@@ -1,0 +1,46 @@
+name: Runner.Listener publish and metadata attribution
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  compare:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [windows-2025, windows-11-arm]
+        block: [0, 1, 2, 3]
+        task: [publish, paths]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    env:
+      BLOCK: ${{ matrix.block }}
+      LABEL: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - shell: pwsh
+        env: {STUDY_ENVIRONMENT: '${{ runner.environment }}'}
+        run: .\study\volumes.ps1
+      - uses: actions/setup-dotnet@v5
+        if: matrix.task == 'publish'
+        with: {dotnet-version: '8.0.427'}
+      - shell: pwsh
+        if: matrix.task == 'publish'
+        run: python study/publish-listener.py
+      - shell: pwsh
+        if: matrix.task == 'paths'
+        run: |
+          $ErrorActionPreference='Stop'
+          $env:TEMP=$env:TMP=$env:TMPDIR='C:\matched-storage-temp\probe'
+          New-Item -ItemType Directory -Force $env:TEMP | Out-Null
+          foreach ($fs in 'R','S') {
+            $root="${fs}:\study\work"
+            New-Item -ItemType Directory -Path $root -Force | Out-Null
+            .\node\prepare.ps1 -Id node-react -Root $root
+            if ($LASTEXITCODE) {throw 'prepare failed'}
+          }
+          python study/path-layers.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: observations-${{ matrix.task }}-${{ matrix.runner }}-${{ matrix.block }}
+          path: evidence/
