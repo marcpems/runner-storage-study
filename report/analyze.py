@@ -380,6 +380,13 @@ def generate(args):
             vec = total([arch_vector(a, subset) for a in sorted(expected_arch)]) if label == "Combined" else arch_vector(label, subset)
             add_total(f"{label} | {cohort}", subset, vec)
     if summary:
+        scope_label = "Combined | all projects"
+        head = [row for row in effects if row[0] == scope_label][:3]
+        if head:
+            r.heading("Decision for the measured portfolio")
+            r.paragraph("One pass on x64 plus one on Arm64, equal architecture weight by pass count. Positive means time saved. This is not a forecast of the fleet's workload mix or actual GitHub infrastructure costs.")
+            r.table(["Change", "Minutes saved", "Time saved", "USD at assumed $0.01/min"], [[row[1], row[5], row[6], row[7]] for row in head])
+            r.paragraph("Public standard runner customer charge: $0. Actual GitHub dollar savings = minutes saved times GitHub's internal marginal cost per runner-minute; that rate is not public.")
         r.table(["Pass | scope", "# projects", *[n + " s / min" for n in MODE_NAMES]], summary)
         r.table(["Scope", "Contrast", "Before s", "After s", "Saved s", "Saved min", "Saved %", "Assumed USD saved*"], effects)
     else:
