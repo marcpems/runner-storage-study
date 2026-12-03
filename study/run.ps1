@@ -58,12 +58,20 @@ foreach ($id in $env:IDS.Split(',')) {
             $build = "$repo\$env:SUITE\build.ps1"
             & pwsh -NoLogo -NoProfile -File $prepare -Id $id -Root $root
             if ($LASTEXITCODE) { throw "Prepare failed ($LASTEXITCODE)" }
+            $env:STUDY_TIMING_FILE = "$cacheRoot\operation-seconds.txt"
             $timer = [Diagnostics.Stopwatch]::StartNew()
             & pwsh -NoLogo -NoProfile -File $build -Id $id -Root $root
             $exitCode = $LASTEXITCODE
             $timer.Stop()
             if ($exitCode) { throw "Build failed ($exitCode)" }
-            $row.seconds = $timer.Elapsed.TotalSeconds
+            $row.adapterSeconds = $timer.Elapsed.TotalSeconds
+            $row.seconds = $row.adapterSeconds
+            if (Test-Path -LiteralPath $env:STUDY_TIMING_FILE) {
+                $row.seconds = [double]::Parse((Get-Content $env:STUDY_TIMING_FILE -Raw).Trim(),[cultureinfo]::InvariantCulture)
+                if (![double]::IsFinite($row.seconds) -or $row.seconds -le 0 -or $row.seconds -gt $row.adapterSeconds) {
+                    throw 'Invalid operation timer'
+                }
+            }
             $row.status = 'ok'
         } catch {
             $row.error = $_.Exception.Message
