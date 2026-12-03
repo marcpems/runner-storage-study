@@ -1,0 +1,896 @@
+[
+  {
+    "id": "node-angular",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-antd",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-astro-site",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-axios",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-babel",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-bootstrap",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-build-caprine",
+    "cohort": "node",
+    "source": "https://github.com/sindresorhus/caprine",
+    "revision": "c3cbcf94e0c2f964fc9a709a8192625e57ce5206"
+  },
+  {
+    "id": "node-build-darkreader",
+    "cohort": "node",
+    "source": "https://github.com/darkreader/darkreader",
+    "revision": "1ab90eb5527522c72f5535a33428113e28fb4bf9"
+  },
+  {
+    "id": "node-build-drawdb",
+    "cohort": "node",
+    "source": "https://github.com/drawdb-io/drawdb",
+    "revision": "cc2a1a310f1a904eaec12f6f020c1626d8668734"
+  },
+  {
+    "id": "node-build-fluent-processes",
+    "cohort": "node",
+    "source": "https://github.com/yang991178/fluent-reader",
+    "revision": "5912070309759eff37204a5046caba3c780fa4c0"
+  },
+  {
+    "id": "node-build-uptime-kuma",
+    "cohort": "node",
+    "source": "https://github.com/louislam/uptime-kuma",
+    "revision": "ddbf68609cb76b0f85736ccbcf5683a2e4b9b442"
+  },
+  {
+    "id": "node-build-webtorrent-desktop",
+    "cohort": "node",
+    "source": "https://github.com/webtorrent/webtorrent-desktop",
+    "revision": "6b671e8dfccf092ed49ae2a8cc2d171e1c6eec3b"
+  },
+  {
+    "id": "node-chart",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-echarts",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-express",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-fastify",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-feature-blockbench",
+    "cohort": "node",
+    "source": "https://github.com/JannisX11/blockbench",
+    "revision": "0602f263ae3b9b0377b2614e7d86a29dbe0e8ee6"
+  },
+  {
+    "id": "node-feature-locale",
+    "cohort": "node",
+    "source": "https://github.com/Mintplex-Labs/anything-llm",
+    "revision": "b01447009150507ae0cfd1304e3492fcaf2a92d8"
+  },
+  {
+    "id": "node-feature-lx-lyrics",
+    "cohort": "node",
+    "source": "https://github.com/lyswhut/lx-music-desktop",
+    "revision": "84b463818107c13933505d937519f3554225f537"
+  },
+  {
+    "id": "node-feature-pear-lyrics",
+    "cohort": "node",
+    "source": "https://github.com/pear-devs/pear-desktop",
+    "revision": "37c3cb35519074a32822d79bba8ea2897c712afe"
+  },
+  {
+    "id": "node-feature-twinkle-volume",
+    "cohort": "node",
+    "source": "https://github.com/xanderfrangos/twinkle-tray",
+    "revision": "4498f927ecc0b67971ea97821b78026544e129a9"
+  },
+  {
+    "id": "node-ionic",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-jest",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-jupyter",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-mermaid",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-monaco",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-mongoose",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-mui",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-n8n",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-nestjs",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-next",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-nodecore",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-parcel",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-pm2",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-pnpm",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-prettier",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-prisma",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-react",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-red",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-remix",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-router",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-sequelize",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-socketio",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-svelte",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-tailwind",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-tanquery",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-tantable",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-tauri",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-three",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-trpc",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-typeorm",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-typescript",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-unit-affine",
+    "cohort": "node",
+    "source": "https://github.com/toeverything/AFFiNE",
+    "revision": "92fa91066c50a46dda955417de9ab2e27569ed9b"
+  },
+  {
+    "id": "node-unit-altair",
+    "cohort": "node",
+    "source": "https://github.com/altair-graphql/altair",
+    "revision": "2deae0675ebf170e0bc8eac743de609a1c7dd07d"
+  },
+  {
+    "id": "node-unit-angular-cli",
+    "cohort": "node",
+    "source": "https://github.com/angular/angular-cli",
+    "revision": "1e4b0960d804c7b70f9eacb6fc01206cd90864c2"
+  },
+  {
+    "id": "node-unit-appsmith",
+    "cohort": "node",
+    "source": "https://github.com/appsmithorg/appsmith",
+    "revision": "1102c1735f890c27dcef8fa245492c6847fb310a"
+  },
+  {
+    "id": "node-unit-backstage",
+    "cohort": "node",
+    "source": "https://github.com/backstage/backstage",
+    "revision": "3e7b88dd5439be33672b146831f49c8d5a98b3da"
+  },
+  {
+    "id": "node-unit-beekeeper-studio",
+    "cohort": "node",
+    "source": "https://github.com/beekeeper-studio/beekeeper-studio",
+    "revision": "f62d7f0aba17f4e72bf093c24ca734510afd9478"
+  },
+  {
+    "id": "node-unit-bruno",
+    "cohort": "node",
+    "source": "https://github.com/usebruno/bruno",
+    "revision": "7ebed64e74b37c0495c12f96e82c41ddc2768f50"
+  },
+  {
+    "id": "node-unit-budibase",
+    "cohort": "node",
+    "source": "https://github.com/Budibase/budibase",
+    "revision": "b75dcf2100b5fb7ba7687327f0cdaaeda5f59a1b"
+  },
+  {
+    "id": "node-unit-calbooker",
+    "cohort": "node",
+    "source": "https://github.com/calcom/cal.diy",
+    "revision": "ae027bb70e694e2d2c44569f398d6cbcee0389b1"
+  },
+  {
+    "id": "node-unit-cc-haha",
+    "cohort": "node",
+    "source": "https://github.com/NanmiCoder/cc-haha",
+    "revision": "f0f124f457920679a92ef0bcfe00edb99e785318"
+  },
+  {
+    "id": "node-unit-chatwoot",
+    "cohort": "node",
+    "source": "https://github.com/chatwoot/chatwoot",
+    "revision": "06e6bf2bd041ae6e2fa5236b1c87d8ce349c92a0"
+  },
+  {
+    "id": "node-unit-clients",
+    "cohort": "node",
+    "source": "https://github.com/bitwarden/clients",
+    "revision": "0c699a580e264d95aa70b005941ff3140041f546"
+  },
+  {
+    "id": "node-unit-codepilot",
+    "cohort": "node",
+    "source": "https://github.com/op7418/CodePilot",
+    "revision": "65b3b4cdad84302bbc45399b06f351bf709ce4e6"
+  },
+  {
+    "id": "node-unit-components",
+    "cohort": "node",
+    "source": "https://github.com/angular/components",
+    "revision": "ae4e993c906a8ce860049757548895353d954f71"
+  },
+  {
+    "id": "node-unit-create-react-app",
+    "cohort": "node",
+    "source": "https://github.com/react/create-react-app",
+    "revision": "6254386531d263688ccfa542d0e628fbc0de0b28"
+  },
+  {
+    "id": "node-unit-cypress",
+    "cohort": "node",
+    "source": "https://github.com/cypress-io/cypress",
+    "revision": "e736e9fdf20799edcd8ffc30d730ed0ff27e0779"
+  },
+  {
+    "id": "node-unit-desktop",
+    "cohort": "node",
+    "source": "https://github.com/desktop/desktop",
+    "revision": "b668ecbac86e2b73a393c3ea1c45ef4044159a17"
+  },
+  {
+    "id": "node-unit-dify",
+    "cohort": "node",
+    "source": "https://github.com/langgenius/dify",
+    "revision": "3358a6858e1220c50809f8bfbf4b85fbd01cb500"
+  },
+  {
+    "id": "node-unit-directus",
+    "cohort": "node",
+    "source": "https://github.com/directus/directus",
+    "revision": "4856582eec1ea426f115b79a875c44c819fe0b9d"
+  },
+  {
+    "id": "node-unit-docsify",
+    "cohort": "node",
+    "source": "https://github.com/docsifyjs/docsify",
+    "revision": "0e0cd50b326042d37b1f613eb654434c5db0e2df"
+  },
+  {
+    "id": "node-unit-docusaurus",
+    "cohort": "node",
+    "source": "https://github.com/meta/docusaurus",
+    "revision": "f42dfa23cabe9be61a8e408779114bc2f424e587"
+  },
+  {
+    "id": "node-unit-drawio-desktop",
+    "cohort": "node",
+    "source": "https://github.com/jgraph/drawio-desktop",
+    "revision": "5e8406789216bed8f043bc503f4927b4034d7a71"
+  },
+  {
+    "id": "node-unit-electerm",
+    "cohort": "node",
+    "source": "https://github.com/electerm/electerm",
+    "revision": "69950bf64ac175220d0b1faa4624c03f47a63295"
+  },
+  {
+    "id": "node-unit-electron",
+    "cohort": "node",
+    "source": "https://github.com/electron/electron",
+    "revision": "b5e057bafe526dea89ee79d024da6bce638dbe18"
+  },
+  {
+    "id": "node-unit-excalidraw",
+    "cohort": "node",
+    "source": "https://github.com/excalidraw/excalidraw",
+    "revision": "a0d99e7191a5a0c6c08268c7a3742a36bb5c0fe6"
+  },
+  {
+    "id": "node-unit-expo",
+    "cohort": "node",
+    "source": "https://github.com/expo/expo",
+    "revision": "87667e3bb7a0e90f0d69abbe0f75a6a56257b387"
+  },
+  {
+    "id": "node-unit-ferdium-app",
+    "cohort": "node",
+    "source": "https://github.com/ferdium/ferdium-app",
+    "revision": "deabf8308f37cde7d9baba5729f90d885fab3341"
+  },
+  {
+    "id": "node-unit-fiddle",
+    "cohort": "node",
+    "source": "https://github.com/electron/fiddle",
+    "revision": "9c1d4367c87a64835ac0d363e46e6710be497edf"
+  },
+  {
+    "id": "node-unit-firecrawl",
+    "cohort": "node",
+    "source": "https://github.com/firecrawl/firecrawl",
+    "revision": "73aea360cd271c5b55a24634995c277a61e6a2b9"
+  },
+  {
+    "id": "node-unit-flowise",
+    "cohort": "node",
+    "source": "https://github.com/FlowiseAI/Flowise",
+    "revision": "9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb"
+  },
+  {
+    "id": "node-unit-formbricks",
+    "cohort": "node",
+    "source": "https://github.com/formbricks/formbricks",
+    "revision": "8244052b68fa995a38c4d41d20ee99d0f2e55522"
+  },
+  {
+    "id": "node-unit-freecodecamp",
+    "cohort": "node",
+    "source": "https://github.com/freeCodeCamp/freeCodeCamp",
+    "revision": "0ecad898e64b4553ff625f9c9d7d14d642cf296b"
+  },
+  {
+    "id": "node-unit-gatsby",
+    "cohort": "node",
+    "source": "https://github.com/gatsbyjs/gatsby",
+    "revision": "0ac6c88a72c4dfd4d541e3ac43c664343e8e15b6"
+  },
+  {
+    "id": "node-unit-ghost",
+    "cohort": "node",
+    "source": "https://github.com/TryGhost/Ghost",
+    "revision": "a6a9ba9806af97a3e4b0e46e6b425d7560b19411"
+  },
+  {
+    "id": "node-unit-grafana",
+    "cohort": "node",
+    "source": "https://github.com/grafana/grafana",
+    "revision": "e09ef249c60d25e6f2786122ec5cd606f9c9c44b"
+  },
+  {
+    "id": "node-unit-homepage",
+    "cohort": "node",
+    "source": "https://github.com/gethomepage/homepage",
+    "revision": "a0cbe92a505f8bccc50a4f1ab8e7d3c94664cea0"
+  },
+  {
+    "id": "node-unit-hoppscotch",
+    "cohort": "node",
+    "source": "https://github.com/hoppscotch/hoppscotch",
+    "revision": "6177eae1875ea4cc8fc46604d65bf85478912d85"
+  },
+  {
+    "id": "node-unit-immich",
+    "cohort": "node",
+    "source": "https://github.com/immich-app/immich",
+    "revision": "b4b0f78a5955200a0cbb0c210abed17579f74695"
+  },
+  {
+    "id": "node-unit-insomnia",
+    "cohort": "node",
+    "source": "https://github.com/Kong/insomnia",
+    "revision": "95127d9f384324940383c0a86ed1d077d5701d7f"
+  },
+  {
+    "id": "node-unit-joplin",
+    "cohort": "node",
+    "source": "https://github.com/laurent22/joplin",
+    "revision": "c22ff6cc14d43844baf8f8f78e16769c967c762e"
+  },
+  {
+    "id": "node-unit-kibana",
+    "cohort": "node",
+    "source": "https://github.com/elastic/kibana",
+    "revision": "11dbb177e6c8c2195cc1af814e0854830a344067"
+  },
+  {
+    "id": "node-unit-kit",
+    "cohort": "node",
+    "source": "https://github.com/sveltejs/kit",
+    "revision": "eca36e941edf5eece3f9cb7965c53cd5760855fb"
+  },
+  {
+    "id": "node-unit-langfuse",
+    "cohort": "node",
+    "source": "https://github.com/langfuse/langfuse",
+    "revision": "969a060d200e6a6b9edd133dd1c3d9ff3fbffc99"
+  },
+  {
+    "id": "node-unit-lepton",
+    "cohort": "node",
+    "source": "https://github.com/hackjutsu/Lepton",
+    "revision": "64b0890cf3719a396d9b4b496c813a8b79b378d0"
+  },
+  {
+    "id": "node-unit-lerna",
+    "cohort": "node",
+    "source": "https://github.com/lerna/lerna",
+    "revision": "bf288f73e78b66f458cf6d02a137a592bd1542ad"
+  },
+  {
+    "id": "node-unit-lobehub",
+    "cohort": "node",
+    "source": "https://github.com/lobehub/lobehub",
+    "revision": "b82cd247c0edb20be352969afcbcc95169ac0c8f"
+  },
+  {
+    "id": "node-unit-lobsterai",
+    "cohort": "node",
+    "source": "https://github.com/netease-youdao/LobsterAI",
+    "revision": "a3a2aad72ed705edae00e8fa921176ab171db39e"
+  },
+  {
+    "id": "node-unit-logseq",
+    "cohort": "node",
+    "source": "https://github.com/logseq/logseq",
+    "revision": "948163bf2c105e76c128c84988cf2106b716a26a"
+  },
+  {
+    "id": "node-unit-mailspring",
+    "cohort": "node",
+    "source": "https://github.com/Foundry376/Mailspring",
+    "revision": "7a8ab27168960f967c3b572b014edea6db729655"
+  },
+  {
+    "id": "node-unit-marktext",
+    "cohort": "node",
+    "source": "https://github.com/marktext/marktext",
+    "revision": "95a14e5c9b3049c465eeb8b01ac94bb7678cc845"
+  },
+  {
+    "id": "node-unit-meteor",
+    "cohort": "node",
+    "source": "https://github.com/meteor/meteor",
+    "revision": "d1411d25bc1cc2bc8db958bfc2835e62a7c308cd"
+  },
+  {
+    "id": "node-unit-mockoon",
+    "cohort": "node",
+    "source": "https://github.com/mockoon/mockoon",
+    "revision": "69f6cdef1a732b2c29f7e05f652d7bd48c8a74c0"
+  },
+  {
+    "id": "node-unit-mqttx",
+    "cohort": "node",
+    "source": "https://github.com/emqx/MQTTX",
+    "revision": "c4cd178d82870fcc083bba92afb05805004ed654"
+  },
+  {
+    "id": "node-unit-mullvadvpn-app",
+    "cohort": "node",
+    "source": "https://github.com/mullvad/mullvadvpn-app",
+    "revision": "a28986ada17e1bd49220cee4e7807748e550e2f2"
+  },
+  {
+    "id": "node-unit-nativescript",
+    "cohort": "node",
+    "source": "https://github.com/NativeScript/NativeScript",
+    "revision": "5911fbe4740e816279bce2c34d2ee44bd677ad92"
+  },
+  {
+    "id": "node-unit-nextchat",
+    "cohort": "node",
+    "source": "https://github.com/ChatGPTNextWeb/NextChat",
+    "revision": "1d3dc331512929a4b1d3e82354e72acce33b5c7a"
+  },
+  {
+    "id": "node-unit-nocobase",
+    "cohort": "node",
+    "source": "https://github.com/nocobase/nocobase",
+    "revision": "af4a7a53fcbd4a89d8f9d2aa543304b1fde7e32a"
+  },
+  {
+    "id": "node-unit-nocodb",
+    "cohort": "node",
+    "source": "https://github.com/nocodb/nocodb",
+    "revision": "bf74317f660ea4373659ac4591e432eab2e472e1"
+  },
+  {
+    "id": "node-unit-nuxt",
+    "cohort": "node",
+    "source": "https://github.com/nuxt/nuxt",
+    "revision": "6769a251d1b4f11e7b5c898862bd575a29d357d5"
+  },
+  {
+    "id": "node-unit-nx",
+    "cohort": "node",
+    "source": "https://github.com/nrwl/nx",
+    "revision": "de268d8545f6f67c8a10efac698b1dcf5dfe80df"
+  },
+  {
+    "id": "node-unit-open-webui",
+    "cohort": "node",
+    "source": "https://github.com/open-webui/open-webui",
+    "revision": "926f826eaef6179c092a936eede6c7363e425975"
+  },
+  {
+    "id": "node-unit-openclaw",
+    "cohort": "node",
+    "source": "https://github.com/openclaw/openclaw",
+    "revision": "4fd7d7af0e748c882c863b56e3e44e7050974113"
+  },
+  {
+    "id": "node-unit-outline",
+    "cohort": "node",
+    "source": "https://github.com/outline/outline",
+    "revision": "d3aab08d3d77cb0f2de305034921c0661565692d"
+  },
+  {
+    "id": "node-unit-payload",
+    "cohort": "node",
+    "source": "https://github.com/payloadcms/payload",
+    "revision": "9402c414cfb0b4b863d52a8ad3b5e99bad2025f9"
+  },
+  {
+    "id": "node-unit-picgo",
+    "cohort": "node",
+    "source": "https://github.com/Molunerfinn/PicGo",
+    "revision": "bf4069bd3bdbec9b33d43e37df6bc91265415d47"
+  },
+  {
+    "id": "node-unit-plane",
+    "cohort": "node",
+    "source": "https://github.com/makeplane/plane",
+    "revision": "723bb178f97b87e80a23df9eed134eb1388d7465"
+  },
+  {
+    "id": "node-unit-puppeteer",
+    "cohort": "node",
+    "source": "https://github.com/puppeteer/puppeteer",
+    "revision": "d1ab44e96472b4d1b92b7f2209ad6e9c432d7a4b"
+  },
+  {
+    "id": "node-unit-quasar",
+    "cohort": "node",
+    "source": "https://github.com/quasarframework/quasar",
+    "revision": "7de7b9f8fd64848fa64b9dd5cb303ffa05e71f23"
+  },
+  {
+    "id": "node-unit-react-native",
+    "cohort": "node",
+    "source": "https://github.com/react/react-native",
+    "revision": "51ac72763683923a52bee79686ba2c9ac3338285"
+  },
+  {
+    "id": "node-unit-refined-github",
+    "cohort": "node",
+    "source": "https://github.com/refined-github/refined-github",
+    "revision": "67bd94070b353bf493e905b4c3df6950f73dc39b"
+  },
+  {
+    "id": "node-unit-responsively-app",
+    "cohort": "node",
+    "source": "https://github.com/responsively-org/responsively-app",
+    "revision": "048d018de294791dab42e628269844dfb6471a0a"
+  },
+  {
+    "id": "node-unit-rocket-chat",
+    "cohort": "node",
+    "source": "https://github.com/RocketChat/Rocket.Chat",
+    "revision": "d97d125a29c4e8e979b9346ef95dbd73af66a883"
+  },
+  {
+    "id": "node-unit-signal-desktop",
+    "cohort": "node",
+    "source": "https://github.com/signalapp/Signal-Desktop",
+    "revision": "01e59719454fec204b3f7902fb663d68419848c9"
+  },
+  {
+    "id": "node-unit-sim",
+    "cohort": "node",
+    "source": "https://github.com/simstudioai/sim",
+    "revision": "14d835fa3cb5a1680a6770fc85db25af62456402"
+  },
+  {
+    "id": "node-unit-storybook",
+    "cohort": "node",
+    "source": "https://github.com/storybookjs/storybook",
+    "revision": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1"
+  },
+  {
+    "id": "node-unit-strapi",
+    "cohort": "node",
+    "source": "https://github.com/strapi/strapi",
+    "revision": "a8555e1bded71bd5b33734296c7a83a00bec0e57"
+  },
+  {
+    "id": "node-unit-supabase-docs",
+    "cohort": "node",
+    "source": "https://github.com/supabase/supabase",
+    "revision": "fa9594b21317f6042c389014d7e797224ba734a9"
+  },
+  {
+    "id": "node-unit-superset",
+    "cohort": "node",
+    "source": "https://github.com/apache/superset",
+    "revision": "7a467326dcbf1bcad3bb1ac4aa3453ded1a3500b"
+  },
+  {
+    "id": "node-unit-tabby",
+    "cohort": "node",
+    "source": "https://github.com/Eugeny/tabby",
+    "revision": "dc72f059410a5dd51bfd9ca40242abc9d04579ec"
+  },
+  {
+    "id": "node-unit-teable",
+    "cohort": "node",
+    "source": "https://github.com/teableio/teable",
+    "revision": "1997791c012dc4cfc25ff0a0a4e808c2aaec8b8e"
+  },
+  {
+    "id": "node-unit-theia",
+    "cohort": "node",
+    "source": "https://github.com/eclipse-theia/theia",
+    "revision": "5e5144f81894b942fae93ec92c5b1048cb70d018"
+  },
+  {
+    "id": "node-unit-tooljet",
+    "cohort": "node",
+    "source": "https://github.com/ToolJet/ToolJet",
+    "revision": "a439a40429013fa1010081b26efd88d278736ba3"
+  },
+  {
+    "id": "node-unit-trilium",
+    "cohort": "node",
+    "source": "https://github.com/TriliumNext/Trilium",
+    "revision": "66abb2a1158bd40d4af1e6ecf9d01a0c52228daa"
+  },
+  {
+    "id": "node-unit-ui",
+    "cohort": "node",
+    "source": "https://github.com/shadcn-ui/ui",
+    "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4"
+  },
+  {
+    "id": "node-unit-vscode",
+    "cohort": "node",
+    "source": "https://github.com/microsoft/vscode",
+    "revision": "3559324635beb4b6f039d0f8dbc3dcacea9c0519"
+  },
+  {
+    "id": "node-unit-vuepress",
+    "cohort": "node",
+    "source": "https://github.com/vuejs/vuepress",
+    "revision": "9fb4bb00925d9409e6732118e996411c6a82c85d"
+  },
+  {
+    "id": "node-unit-webdriverio",
+    "cohort": "node",
+    "source": "https://github.com/webdriverio/webdriverio",
+    "revision": "f50ab796927bf72a9f2fed3a13706b7ba7612ab3"
+  },
+  {
+    "id": "node-unit-zettlr",
+    "cohort": "node",
+    "source": "https://github.com/Zettlr/Zettlr",
+    "revision": "141c02cf8f1d5560051016724036be59782325bf"
+  },
+  {
+    "id": "node-vite",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-vitepress",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-vitest",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-vue2",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-vue3",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-webpack",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-webui-minifier",
+    "cohort": "node",
+    "source": "https://github.com/chromium/chromium",
+    "revision": "dc29041227b4062bc463237d12e502c54e771130"
+  },
+  {
+    "id": "node-yarn",
+    "cohort": "node",
+    "source": "https://github.com/marcpems/windows-node-perf-lab",
+    "revision": "46729b06fb39cb795293787e653c5e8b281bbbb5"
+  },
+  {
+    "id": "node-zy-templates",
+    "cohort": "node",
+    "source": "https://github.com/Hunlongyu/ZY-Player",
+    "revision": "68fd0d0c6ae79de3d1a7400a85d704f3717e1140"
+  }
+]

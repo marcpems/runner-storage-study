@@ -1,0 +1,3 @@
+.lock-generation/
+.adapter-smoke/
+__pycache__/

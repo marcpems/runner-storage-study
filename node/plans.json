@@ -1,0 +1,2106 @@
+{
+  "node-angular": {
+    "specs": [
+      "@angular/compiler@19.2.15"
+    ],
+    "lock": "179d03cd493a2dce2fcf"
+  },
+  "node-antd": {
+    "specs": [
+      "antd@5.27.4",
+      "react-dom@18.3.1",
+      "react@18.3.1"
+    ],
+    "lock": "c3f9e2e42f93b84e16e4"
+  },
+  "node-astro-site": {
+    "specs": [
+      "astro@5.14.4"
+    ],
+    "lock": "fb580dd9e33624dfba90"
+  },
+  "node-axios": {
+    "specs": [
+      "axios@1.12.2"
+    ],
+    "lock": "7234da50031ee60d4c52"
+  },
+  "node-babel": {
+    "specs": [
+      "@babel/core@7.28.4",
+      "@babel/plugin-transform-typescript@7.28.0"
+    ],
+    "lock": "555e789a34b8fc60da42"
+  },
+  "node-bootstrap": {
+    "specs": [
+      "bootstrap@5.3.8",
+      "sass@1.93.2"
+    ],
+    "lock": "a86eff0305902c37c56f"
+  },
+  "node-build-caprine": {
+    "argv": [
+      "node_modules/typescript/bin/tsc"
+    ],
+    "clean": [
+      "dist-js"
+    ],
+    "outputs": [
+      "dist-js/index.js"
+    ],
+    "sha256": "2e9dc75fb8ca2912c2d58aa405706eeb958a073cc0967f33bb9af63e7c79d093"
+  },
+  "node-build-darkreader": {
+    "argv": [
+      "--max-old-space-size=3072",
+      "tasks/cli.js",
+      "build",
+      "--release",
+      "--chrome-mv3"
+    ],
+    "clean": [
+      "build/release"
+    ],
+    "outputs": [
+      "build/release/chrome-mv3/manifest.json"
+    ],
+    "sha256": "4acda2b7ab8ba0bb594223141e120ec8555b91de3a15fcf41ee1185a994603aa"
+  },
+  "node-build-drawdb": {
+    "argv": [
+      "node_modules/vite/bin/vite.js",
+      "build"
+    ],
+    "clean": [
+      "dist"
+    ],
+    "outputs": [
+      "dist/index.html"
+    ],
+    "sha256": "2d4b17e4fc4d189dc9942cb72ded88b8d96c60d73621bf247a15bf3ee12e0235"
+  },
+  "node-build-fluent-processes": {
+    "argv": [
+      "-e",
+      "const w=require('webpack'),c=require('./webpack.config.js').filter(x=>['electron-main','electron-preload'].includes(x.target));if(c.length!==2)throw Error('missing configs');w(c,(e,s)=>{if(e||s.hasErrors())process.exitCode=1;});"
+    ],
+    "clean": [
+      "dist"
+    ],
+    "outputs": [
+      "dist/electron.js",
+      "dist/preload.js"
+    ],
+    "sha256": "33d480f879f3f9f8b4789f6f88b906a85b569841f81cb02cca6a2d723a94d008"
+  },
+  "node-build-uptime-kuma": {
+    "argv": [
+      "node_modules/vite/bin/vite.js",
+      "build"
+    ],
+    "clean": [
+      "dist"
+    ],
+    "outputs": [
+      "dist/index.html"
+    ],
+    "sha256": "fb7bce6369dbeb4c7f6800d3a0fdb117b29f1a0283b5c0f3451fe1acbe9eb9e4"
+  },
+  "node-build-webtorrent-desktop": {
+    "argv": [
+      "node_modules/@babel/cli/bin/babel.js",
+      "src",
+      "--out-dir",
+      "build"
+    ],
+    "clean": [
+      "build"
+    ],
+    "outputs": [
+      "build/main/index.js"
+    ],
+    "sha256": "d83b9a47578970ea2c2891212f30f577b96d0145f4e4658e694d488579885701"
+  },
+  "node-chart": {
+    "specs": [
+      "@napi-rs/canvas@1.2.0",
+      "chart.js@4.5.0"
+    ],
+    "lock": "b010ad2641a955d7551e"
+  },
+  "node-echarts": {
+    "specs": [
+      "echarts@5.6.0"
+    ],
+    "lock": "fe66db18513f709d1a1e"
+  },
+  "node-express": {
+    "specs": [
+      "express@5.1.0"
+    ],
+    "lock": "27b86f44b6991113433a"
+  },
+  "node-fastify": {
+    "specs": [
+      "fastify@5.6.1"
+    ],
+    "lock": "776e0e424c77a4e529c9"
+  },
+  "node-feature-blockbench": {
+    "sourceTask": {
+      "repo": "JannisX11/blockbench",
+      "sha": "0602f263ae3b9b0377b2614e7d86a29dbe0e8ee6",
+      "test": null,
+      "files": [
+        "js/util/yaml.ts",
+        "js/util/array_util.js"
+      ],
+      "runner": "api",
+      "packages": [],
+      "operation": "Parse 240 modeling configuration values with Blockbench\u2019s YAML reader"
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-feature-locale": {
+    "sourceTask": {
+      "repo": "Mintplex-Labs/anything-llm",
+      "sha": "b01447009150507ae0cfd1304e3492fcaf2a92d8",
+      "test": null,
+      "files": [
+        "server/utils/userLocale.js"
+      ],
+      "runner": "api",
+      "packages": [],
+      "operation": "Validate and cache locale/time zones in the server request metadata cache"
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-feature-lx-lyrics": {
+    "sourceTask": {
+      "repo": "lyswhut/lx-music-desktop",
+      "sha": "84b463818107c13933505d937519f3554225f537",
+      "test": null,
+      "files": [
+        "src/common/utils/lyricUtils/util.ts"
+      ],
+      "runner": "api",
+      "packages": [],
+      "operation": "Decode named entities in music/lyrics display strings"
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-feature-pear-lyrics": {
+    "sourceTask": {
+      "repo": "pear-devs/pear-desktop",
+      "sha": "37c3cb35519074a32822d79bba8ea2897c712afe",
+      "test": null,
+      "files": [
+        "src/plugins/synced-lyrics/parsers/lrc.ts"
+      ],
+      "runner": "api",
+      "packages": [],
+      "operation": "Parse 120 timestamped LRC lyric lines and validate the final timestamp"
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-feature-twinkle-volume": {
+    "sourceTask": {
+      "repo": "xanderfrangos/twinkle-tray",
+      "sha": "4498f927ecc0b67971ea97821b78026544e129a9",
+      "test": null,
+      "files": [
+        "src/volume-utils.js"
+      ],
+      "runner": "api",
+      "packages": [],
+      "operation": "Convert between slider percentages and raw DDC values using the application\u2019s volume mapping"
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-ionic": {
+    "specs": [
+      "@ionic/core@8.7.5"
+    ],
+    "lock": "98d7d4ae9732bf685406"
+  },
+  "node-jest": {
+    "specs": [
+      "jest@29.7.0"
+    ],
+    "lock": "5f17d23f996408a4092f"
+  },
+  "node-jupyter": {
+    "specs": [
+      "@jupyterlab/nbformat@4.4.10"
+    ],
+    "lock": "b40ed8f0a2b648310f2c"
+  },
+  "node-mermaid": {
+    "specs": [
+      "mermaid@11.12.0"
+    ],
+    "lock": "6059a414d0892e2d0068"
+  },
+  "node-monaco": {
+    "specs": [
+      "monaco-editor@0.52.2"
+    ],
+    "lock": "1a41c0188d02c97749f1"
+  },
+  "node-mongoose": {
+    "specs": [
+      "mongoose@8.19.1"
+    ],
+    "lock": "8f79e1c129b0b376c285"
+  },
+  "node-mui": {
+    "specs": [
+      "@emotion/react@11.14.0",
+      "@emotion/styled@11.14.1",
+      "@mui/material@6.4.12",
+      "react-dom@18.3.1",
+      "react@18.3.1"
+    ],
+    "lock": "0e059ac8841591cf2d61"
+  },
+  "node-n8n": {
+    "specs": [
+      "n8n-workflow@1.113.0"
+    ],
+    "lock": "10333317833dfeda7922"
+  },
+  "node-nestjs": {
+    "specs": [
+      "@nestjs/common@11.1.6",
+      "@nestjs/core@11.1.6",
+      "reflect-metadata@0.2.2",
+      "rxjs@7.8.2"
+    ],
+    "lock": "96787a071363a952bfad"
+  },
+  "node-next": {
+    "specs": [
+      "next@14.2.33",
+      "react-dom@18.3.1",
+      "react@18.3.1"
+    ],
+    "lock": "dd6dc23de89ef7fdc241"
+  },
+  "node-nodecore": {
+    "specs": [],
+    "lock": "4f53cda18c2baa0c0354"
+  },
+  "node-parcel": {
+    "specs": [
+      "@parcel/diagnostic@2.15.4"
+    ],
+    "lock": "d44ef830d5c7a7e925f1"
+  },
+  "node-pm2": {
+    "specs": [
+      "pm2@6.0.13"
+    ],
+    "lock": "47937d3f743289c66242"
+  },
+  "node-pnpm": {
+    "specs": [
+      "pnpm@10.18.2"
+    ],
+    "lock": "a96776478a9f9739dc78"
+  },
+  "node-prettier": {
+    "specs": [
+      "prettier@3.6.2"
+    ],
+    "lock": "7b63e1cc75c0684ae98e"
+  },
+  "node-prisma": {
+    "specs": [
+      "@prisma/internals@6.17.1"
+    ],
+    "lock": "6ef8cb669aa1e766602f"
+  },
+  "node-react": {
+    "specs": [
+      "react-dom@18.3.1",
+      "react@18.3.1"
+    ],
+    "lock": "19d1e19b8a30afe321bd"
+  },
+  "node-red": {
+    "specs": [
+      "@node-red/util@4.1.0"
+    ],
+    "lock": "8b8734462bab713b1832"
+  },
+  "node-remix": {
+    "specs": [
+      "@remix-run/node@2.17.0"
+    ],
+    "lock": "0ef200d1e4b54227c247"
+  },
+  "node-router": {
+    "specs": [
+      "react-dom@19.1.1",
+      "react-router@7.9.4",
+      "react@19.1.1"
+    ],
+    "lock": "35e81354899e2dec4f18"
+  },
+  "node-sequelize": {
+    "specs": [
+      "sequelize@6.37.7"
+    ],
+    "lock": "6f69521709ba06f8040d"
+  },
+  "node-socketio": {
+    "specs": [
+      "socket.io-client@4.8.1",
+      "socket.io@4.8.1"
+    ],
+    "lock": "e4ecdc355ac93754fc99"
+  },
+  "node-svelte": {
+    "specs": [
+      "svelte@5.39.6"
+    ],
+    "lock": "016491c4a6023c32fdc7"
+  },
+  "node-tailwind": {
+    "specs": [
+      "tailwindcss@4.1.14"
+    ],
+    "lock": "73da6dc704fd86b49d0a"
+  },
+  "node-tanquery": {
+    "specs": [
+      "@tanstack/query-core@5.90.5"
+    ],
+    "lock": "aea408cf0ff560e06a55"
+  },
+  "node-tantable": {
+    "specs": [
+      "@tanstack/table-core@8.21.3"
+    ],
+    "lock": "761dd1e334025c365c22"
+  },
+  "node-tauri": {
+    "specs": [
+      "@tauri-apps/api@2.8.0"
+    ],
+    "lock": "98f98ce1b1db5eb588f3"
+  },
+  "node-three": {
+    "specs": [
+      "three@0.180.0"
+    ],
+    "lock": "4d9be0e5ff9edef788cb"
+  },
+  "node-trpc": {
+    "specs": [
+      "@trpc/server@11.6.0"
+    ],
+    "lock": "0d4a9109f1600b521560"
+  },
+  "node-typeorm": {
+    "specs": [
+      "reflect-metadata@0.2.2",
+      "sql.js@1.13.0",
+      "typeorm@0.3.27"
+    ],
+    "lock": "d0e1d9c40423e33bc83c"
+  },
+  "node-typescript": {
+    "specs": [
+      "typescript@5.9.3"
+    ],
+    "lock": "9cfe12616e7f9e8ede3e"
+  },
+  "node-unit-affine": {
+    "sourceTask": {
+      "repo": "toeverything/AFFiNE",
+      "sha": "92fa91066c50a46dda955417de9ab2e27569ed9b",
+      "test": "packages/common/infra/src/utils/__tests__/async-lock.spec.ts",
+      "files": [
+        "packages/common/infra/src/utils/__tests__/async-lock.spec.ts",
+        "packages/common/infra/src/utils/async-lock.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-altair": {
+    "sourceTask": {
+      "repo": "altair-graphql/altair",
+      "sha": "2deae0675ebf170e0bc8eac743de609a1c7dd07d",
+      "test": "packages/altair-core/src/utils/dot-notation.spec.ts",
+      "files": [
+        "packages/altair-core/src/utils/dot-notation.spec.ts",
+        "packages/altair-core/src/utils/dot-notation.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-angular-cli": {
+    "sourceTask": {
+      "repo": "angular/angular-cli",
+      "sha": "1e4b0960d804c7b70f9eacb6fc01206cd90864c2",
+      "test": "packages/angular/build/src/utils/debug-id_spec.ts",
+      "files": [
+        "packages/angular/build/src/utils/debug-id_spec.ts",
+        "packages/angular/build/src/utils/debug-id.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-appsmith": {
+    "sourceTask": {
+      "repo": "appsmithorg/appsmith",
+      "sha": "1102c1735f890c27dcef8fa245492c6847fb310a",
+      "test": "app/client/src/utils/autoHeight/reflow.test.ts",
+      "files": [
+        "app/client/src/utils/autoHeight/reflow.test.ts",
+        "app/client/src/utils/autoHeight/reflow.ts",
+        "app/client/src/utils/autoHeight/helpers.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-backstage": {
+    "sourceTask": {
+      "repo": "backstage/backstage",
+      "sha": "3e7b88dd5439be33672b146831f49c8d5a98b3da",
+      "test": "packages/ui/src/utils/selectableCollection.test.ts",
+      "files": [
+        "packages/ui/src/utils/selectableCollection.test.ts",
+        "packages/ui/src/utils/selectableCollection.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [],
+      "jestSpies": true
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-beekeeper-studio": {
+    "sourceTask": {
+      "repo": "beekeeper-studio/beekeeper-studio",
+      "sha": "f62d7f0aba17f4e72bf093c24ca734510afd9478",
+      "test": "apps/ui-kit/tests/unit/tree/tree.spec.ts",
+      "files": [
+        "apps/ui-kit/tests/unit/tree/tree.spec.ts",
+        "apps/ui-kit/lib/components/tree/tree.ts",
+        "apps/ui-kit/lib/components/tree/types.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-bruno": {
+    "sourceTask": {
+      "repo": "usebruno/bruno",
+      "sha": "7ebed64e74b37c0495c12f96e82c41ddc2768f50",
+      "test": "packages/bruno-lang/v2/tests/utils.spec.js",
+      "files": [
+        "packages/bruno-lang/v2/tests/utils.spec.js",
+        "packages/bruno-lang/v2/src/utils.js"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-budibase": {
+    "sourceTask": {
+      "repo": "Budibase/budibase",
+      "sha": "b75dcf2100b5fb7ba7687327f0cdaaeda5f59a1b",
+      "test": "packages/frontend-core/src/utils/aiTools.test.ts",
+      "files": [
+        "packages/frontend-core/src/utils/aiTools.test.ts",
+        "packages/frontend-core/src/utils/aiTools.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-calbooker": {
+    "sourceTask": {
+      "repo": "calcom/cal.diy",
+      "sha": "ae027bb70e694e2d2c44569f398d6cbcee0389b1",
+      "test": "packages/features/bookings/Booker/utils/areDifferentValidMonths.test.ts",
+      "files": [
+        "packages/features/bookings/Booker/utils/areDifferentValidMonths.test.ts",
+        "packages/features/bookings/Booker/utils/areDifferentValidMonths.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-cc-haha": {
+    "sourceTask": {
+      "repo": "NanmiCoder/cc-haha",
+      "sha": "f0f124f457920679a92ef0bcfe00edb99e785318",
+      "test": "desktop/src/lib/trace/formatters.test.ts",
+      "files": [
+        "desktop/src/lib/trace/formatters.test.ts",
+        "desktop/src/lib/trace/formatters.ts",
+        "desktop/src/lib/formatTokenCount.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-chatwoot": {
+    "sourceTask": {
+      "repo": "chatwoot/chatwoot",
+      "sha": "06e6bf2bd041ae6e2fa5236b1c87d8ce349c92a0",
+      "test": "app/javascript/shared/helpers/specs/MessageFormatter.spec.js",
+      "files": [
+        "app/javascript/shared/helpers/specs/MessageFormatter.spec.js",
+        "app/javascript/shared/helpers/MessageFormatter.js",
+        "app/javascript/shared/helpers/markdownIt/linkifyHardBreak.js",
+        "app/javascript/shared/helpers/markdownIt/link.js"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "markdown-it@14.1.0",
+        "markdown-it-link-attributes@4.0.1",
+        "jsdom@26.1.0"
+      ],
+      "environment": "jsdom"
+    },
+    "specs": [
+      "jsdom@26.1.0",
+      "markdown-it-link-attributes@4.0.1",
+      "markdown-it@14.1.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "8ee0a27d2f47e368f11e"
+  },
+  "node-unit-clients": {
+    "sourceTask": {
+      "repo": "bitwarden/clients",
+      "sha": "0c699a580e264d95aa70b005941ff3140041f546",
+      "test": "libs/platform/src/util.spec.ts",
+      "files": [
+        "libs/platform/src/util.spec.ts",
+        "libs/platform/src/util.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-codepilot": {
+    "sourceTask": {
+      "repo": "op7418/CodePilot",
+      "sha": "65b3b4cdad84302bbc45399b06f351bf709ce4e6",
+      "test": "src/__tests__/unit/tray-menu-labels.test.ts",
+      "files": [
+        "src/__tests__/unit/tray-menu-labels.test.ts",
+        "src/lib/tray-menu-labels.ts"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-unit-components": {
+    "sourceTask": {
+      "repo": "angular/components",
+      "sha": "ae4e993c906a8ce860049757548895353d954f71",
+      "test": "src/cdk/drag-drop/drag-utils.spec.ts",
+      "files": [
+        "src/cdk/drag-drop/drag-utils.spec.ts",
+        "src/cdk/drag-drop/drag-utils.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-create-react-app": {
+    "sourceTask": {
+      "repo": "react/create-react-app",
+      "sha": "6254386531d263688ccfa542d0e628fbc0de0b28",
+      "test": "packages/react-dev-utils/__tests__/getPublicUrlOrPath.test.js",
+      "files": [
+        "packages/react-dev-utils/__tests__/getPublicUrlOrPath.test.js",
+        "packages/react-dev-utils/getPublicUrlOrPath.js"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-cypress": {
+    "sourceTask": {
+      "repo": "cypress-io/cypress",
+      "sha": "e736e9fdf20799edcd8ffc30d730ed0ff27e0779",
+      "test": "cli/test/lib/tap/render-format.spec.ts",
+      "files": [
+        "cli/test/lib/tap/render-format.spec.ts",
+        "cli/lib/tap/render/format.ts"
+      ],
+      "runner": "vitest",
+      "packages": [
+        "chalk@4.1.2",
+        "strip-ansi@6.0.1"
+      ]
+    },
+    "specs": [
+      "chalk@4.1.2",
+      "strip-ansi@6.0.1",
+      "vitest@3.2.4"
+    ],
+    "lock": "bd12a59bc2287d9fdca9"
+  },
+  "node-unit-desktop": {
+    "sourceTask": {
+      "repo": "desktop/desktop",
+      "sha": "b668ecbac86e2b73a393c3ea1c45ef4044159a17",
+      "test": "app/test/unit/format-duration-test.ts",
+      "files": [
+        "app/test/unit/format-duration-test.ts",
+        "app/src/lib/format-duration.ts"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-unit-dify": {
+    "sourceTask": {
+      "repo": "langgenius/dify",
+      "sha": "3358a6858e1220c50809f8bfbf4b85fbd01cb500",
+      "test": "web/utils/clipboard.spec.ts",
+      "files": [
+        "web/utils/clipboard.spec.ts",
+        "web/utils/clipboard.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "jsdom@26.1.0"
+      ],
+      "environment": "jsdom"
+    },
+    "specs": [
+      "jsdom@26.1.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "ec9256f83fe3969a0db8"
+  },
+  "node-unit-directus": {
+    "sourceTask": {
+      "repo": "directus/directus",
+      "sha": "4856582eec1ea426f115b79a875c44c819fe0b9d",
+      "test": "api/src/utils/url.test.ts",
+      "files": [
+        "api/src/utils/url.test.ts",
+        "api/src/utils/url.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-docsify": {
+    "sourceTask": {
+      "repo": "docsifyjs/docsify",
+      "sha": "0e0cd50b326042d37b1f613eb654434c5db0e2df",
+      "test": "test/unit/core-util.test.js",
+      "files": [
+        "test/unit/core-util.test.js",
+        "src/core/util/index.js",
+        "src/core/util/core.js",
+        "src/core/router/util.js",
+        "src/core/util/env.js"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "jsdom@26.1.0"
+      ],
+      "environment": "jsdom"
+    },
+    "specs": [
+      "jsdom@26.1.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "ec9256f83fe3969a0db8"
+  },
+  "node-unit-docusaurus": {
+    "sourceTask": {
+      "repo": "meta/docusaurus",
+      "sha": "f42dfa23cabe9be61a8e408779114bc2f424e587",
+      "test": "packages/docusaurus-utils/src/__tests__/jsUtils.test.ts",
+      "files": [
+        "packages/docusaurus-utils/src/__tests__/jsUtils.test.ts",
+        "packages/docusaurus-utils/src/jsUtils.ts"
+      ],
+      "runner": "vitest",
+      "packages": [
+        "lodash@4.17.21"
+      ]
+    },
+    "specs": [
+      "lodash@4.17.21",
+      "vitest@3.2.4"
+    ],
+    "lock": "037c182244960eba3ef8"
+  },
+  "node-unit-drawio-desktop": {
+    "sourceTask": {
+      "repo": "jgraph/drawio-desktop",
+      "sha": "5e8406789216bed8f043bc503f4927b4034d7a71",
+      "test": "src/test/update-mode.test.js",
+      "files": [
+        "src/test/update-mode.test.js",
+        "src/main/update-mode.js"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [],
+    "lock": "4f53cda18c2baa0c0354"
+  },
+  "node-unit-electerm": {
+    "sourceTask": {
+      "repo": "electerm/electerm",
+      "sha": "69950bf64ac175220d0b1faa4624c03f47a63295",
+      "test": "src/test/unit-ci/version-compare.spec.js",
+      "files": [
+        "src/test/unit-ci/version-compare.spec.js",
+        "src/app/common/version-compare.js"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [],
+    "lock": "4f53cda18c2baa0c0354"
+  },
+  "node-unit-electron": {
+    "sourceTask": {
+      "repo": "electron/electron",
+      "sha": "b5e057bafe526dea89ee79d024da6bce638dbe18",
+      "test": "script/benchmarks/test/stats.test.mts",
+      "files": [
+        "script/benchmarks/test/stats.test.mts",
+        "script/benchmarks/lib/stats.mts"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-unit-excalidraw": {
+    "sourceTask": {
+      "repo": "excalidraw/excalidraw",
+      "sha": "a0d99e7191a5a0c6c08268c7a3742a36bb5c0fe6",
+      "test": "packages/excalidraw/components/TTDDialog/utils/mermaidValidation.test.ts",
+      "files": [
+        "packages/excalidraw/components/TTDDialog/utils/mermaidValidation.test.ts",
+        "packages/excalidraw/components/TTDDialog/utils/mermaidValidation.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-expo": {
+    "sourceTask": {
+      "repo": "expo/expo",
+      "sha": "87667e3bb7a0e90f0d69abbe0f75a6a56257b387",
+      "test": "packages/@expo/cli/src/utils/__tests__/net-test.ts",
+      "files": [
+        "packages/@expo/cli/src/utils/__tests__/net-test.ts",
+        "packages/@expo/cli/src/utils/net.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-ferdium-app": {
+    "sourceTask": {
+      "repo": "ferdium/ferdium-app",
+      "sha": "deabf8308f37cde7d9baba5729f90d885fab3341",
+      "test": "test/jsUtils.test.ts",
+      "files": [
+        "test/jsUtils.test.ts",
+        "src/jsUtils.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-fiddle": {
+    "sourceTask": {
+      "repo": "electron/fiddle",
+      "sha": "9c1d4367c87a64835ac0d363e46e6710be497edf",
+      "test": "packages/app/src/fiddle/versions.test.ts",
+      "files": [
+        "packages/app/src/fiddle/versions.test.ts",
+        "packages/app/src/fiddle/versions.ts"
+      ],
+      "runner": "vitest",
+      "packages": [
+        "semver@7.7.2"
+      ]
+    },
+    "specs": [
+      "semver@7.7.2",
+      "vitest@3.2.4"
+    ],
+    "lock": "4c0f43521a823d834dde"
+  },
+  "node-unit-firecrawl": {
+    "sourceTask": {
+      "repo": "firecrawl/firecrawl",
+      "sha": "73aea360cd271c5b55a24634995c277a61e6a2b9",
+      "test": "apps/api/src/lib/image-formats.test.ts",
+      "files": [
+        "apps/api/src/lib/image-formats.test.ts",
+        "apps/api/src/lib/image-formats.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-flowise": {
+    "sourceTask": {
+      "repo": "FlowiseAI/Flowise",
+      "sha": "9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb",
+      "test": "packages/agentflow/src/core/utils/variableUtils.test.ts",
+      "files": [
+        "packages/agentflow/src/core/utils/variableUtils.test.ts",
+        "packages/agentflow/src/core/utils/variableUtils.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-formbricks": {
+    "sourceTask": {
+      "repo": "formbricks/formbricks",
+      "sha": "8244052b68fa995a38c4d41d20ee99d0f2e55522",
+      "test": "apps/web/lib/utils/strings.test.ts",
+      "files": [
+        "apps/web/lib/utils/strings.test.ts",
+        "apps/web/lib/utils/strings.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-freecodecamp": {
+    "sourceTask": {
+      "repo": "freeCodeCamp/freeCodeCamp",
+      "sha": "0ecad898e64b4553ff625f9c9d7d14d642cf296b",
+      "test": "api/src/utils/normalize.test.ts",
+      "files": [
+        "api/src/utils/normalize.test.ts",
+        "api/src/utils/normalize.ts"
+      ],
+      "runner": "vitest",
+      "packages": [
+        "lodash-es@4.17.21"
+      ]
+    },
+    "specs": [
+      "lodash-es@4.17.21",
+      "vitest@3.2.4"
+    ],
+    "lock": "d9803521a719d1a2cf34"
+  },
+  "node-unit-gatsby": {
+    "sourceTask": {
+      "repo": "gatsbyjs/gatsby",
+      "sha": "0ac6c88a72c4dfd4d541e3ac43c664343e8e15b6",
+      "test": "packages/gatsby/src/utils/__tests__/mett.ts",
+      "files": [
+        "packages/gatsby/src/utils/__tests__/mett.ts",
+        "packages/gatsby/src/utils/mett.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [],
+      "jestSpies": true
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-ghost": {
+    "sourceTask": {
+      "repo": "TryGhost/Ghost",
+      "sha": "a6a9ba9806af97a3e4b0e46e6b425d7560b19411",
+      "test": "clients/portal/test/utils/is-ios.test.ts",
+      "files": [
+        "clients/portal/test/utils/is-ios.test.ts",
+        "clients/portal/src/utils/is-ios.js"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-grafana": {
+    "sourceTask": {
+      "repo": "grafana/grafana",
+      "sha": "e09ef249c60d25e6f2786122ec5cd606f9c9c44b",
+      "test": "public/app/core/utils/dag.test.ts",
+      "files": [
+        "public/app/core/utils/dag.test.ts",
+        "public/app/core/utils/dag.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-homepage": {
+    "sourceTask": {
+      "repo": "gethomepage/homepage",
+      "sha": "a0cbe92a505f8bccc50a4f1ab8e7d3c94664cea0",
+      "test": "src/utils/highlights.test.js",
+      "files": [
+        "src/utils/highlights.test.js",
+        "src/utils/highlights.js"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-hoppscotch": {
+    "sourceTask": {
+      "repo": "hoppscotch/hoppscotch",
+      "sha": "6177eae1875ea4cc8fc46604d65bf85478912d85",
+      "test": "packages/hoppscotch-common/src/helpers/utils/__tests__/valid.spec.js",
+      "files": [
+        "packages/hoppscotch-common/src/helpers/utils/__tests__/valid.spec.js",
+        "packages/hoppscotch-common/src/helpers/utils/valid.js"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-immich": {
+    "sourceTask": {
+      "repo": "immich-app/immich",
+      "sha": "b4b0f78a5955200a0cbb0c210abed17579f74695",
+      "test": "web/src/lib/utils/byte-units.spec.ts",
+      "files": [
+        "web/src/lib/utils/byte-units.spec.ts",
+        "web/src/lib/utils/byte-units.ts"
+      ],
+      "runner": "vitest",
+      "packages": [],
+      "imports": {
+        "#lib/*": "./web/src/lib/*"
+      }
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-insomnia": {
+    "sourceTask": {
+      "repo": "Kong/insomnia",
+      "sha": "95127d9f384324940383c0a86ed1d077d5701d7f",
+      "test": "packages/insomnia/src/ui/utils/mock-route.test.ts",
+      "files": [
+        "packages/insomnia/src/ui/utils/mock-route.test.ts",
+        "packages/insomnia/src/ui/utils/mock-route.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-joplin": {
+    "sourceTask": {
+      "repo": "laurent22/joplin",
+      "sha": "c22ff6cc14d43844baf8f8f78e16769c967c762e",
+      "test": "packages/utils/url.test.ts",
+      "files": [
+        "packages/utils/url.test.ts",
+        "packages/utils/url.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-kibana": {
+    "sourceTask": {
+      "repo": "elastic/kibana",
+      "sha": "11dbb177e6c8c2195cc1af814e0854830a344067",
+      "test": "packages/kbn-eslint-plugin-i18n/helpers/utils.test.ts",
+      "files": [
+        "packages/kbn-eslint-plugin-i18n/helpers/utils.test.ts",
+        "packages/kbn-eslint-plugin-i18n/helpers/utils.ts",
+        "packages/kbn-eslint-plugin-i18n/helpers/get_jsx_string_value.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "@typescript-eslint/typescript-estree@8.46.1",
+        "he@1.2.0",
+        "typescript@5.9.3"
+      ]
+    },
+    "specs": [
+      "@typescript-eslint/typescript-estree@8.46.1",
+      "he@1.2.0",
+      "typescript@5.9.3",
+      "vitest@3.2.4"
+    ],
+    "lock": "6c0fbfe47d02cb54f211"
+  },
+  "node-unit-kit": {
+    "sourceTask": {
+      "repo": "sveltejs/kit",
+      "sha": "eca36e941edf5eece3f9cb7965c53cd5760855fb",
+      "test": "packages/kit/src/utils/shared-iterator.spec.js",
+      "files": [
+        "packages/kit/src/utils/shared-iterator.spec.js",
+        "packages/kit/src/utils/shared-iterator.js"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-langfuse": {
+    "sourceTask": {
+      "repo": "langfuse/langfuse",
+      "sha": "969a060d200e6a6b9edd133dd1c3d9ff3fbffc99",
+      "test": "packages/shared/src/utils/stringChecks.test.ts",
+      "files": [
+        "packages/shared/src/utils/stringChecks.test.ts",
+        "packages/shared/src/utils/stringChecks.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-lepton": {
+    "sourceTask": {
+      "repo": "hackjutsu/Lepton",
+      "sha": "64b0890cf3719a396d9b4b496c813a8b79b378d0",
+      "test": "tests/utilities/parser.test.js",
+      "files": [
+        "tests/utilities/parser.test.js",
+        "app/utilities/parser/index.js"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-lerna": {
+    "sourceTask": {
+      "repo": "lerna/lerna",
+      "sha": "bf288f73e78b66f458cf6d02a137a592bd1542ad",
+      "test": "libs/core/src/lib/glob-utils/__tests__/is-glob.spec.ts",
+      "files": [
+        "libs/core/src/lib/glob-utils/__tests__/is-glob.spec.ts",
+        "libs/core/src/lib/glob-utils/is-glob.ts",
+        "libs/core/src/lib/glob-utils/is-extglob.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-lobehub": {
+    "sourceTask": {
+      "repo": "lobehub/lobehub",
+      "sha": "b82cd247c0edb20be352969afcbcc95169ac0c8f",
+      "test": "src/utils/gitignore.test.ts",
+      "files": [
+        "src/utils/gitignore.test.ts",
+        "src/utils/gitignore.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-lobsterai": {
+    "sourceTask": {
+      "repo": "netease-youdao/LobsterAI",
+      "sha": "a3a2aad72ed705edae00e8fa921176ab171db39e",
+      "test": "src/renderer/utils/imageDisplaySize.test.ts",
+      "files": [
+        "src/renderer/utils/imageDisplaySize.test.ts",
+        "src/renderer/utils/imageDisplaySize.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-logseq": {
+    "sourceTask": {
+      "repo": "logseq/logseq",
+      "sha": "948163bf2c105e76c128c84988cf2106b716a26a",
+      "test": "scripts/test/logseq/logseq-electron-op-sim.test.cjs",
+      "files": [
+        "scripts/test/logseq/logseq-electron-op-sim.test.cjs",
+        "scripts/lib/logseq-electron-op-sim.cjs"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [],
+    "lock": "4f53cda18c2baa0c0354"
+  },
+  "node-unit-mailspring": {
+    "sourceTask": {
+      "repo": "Foundry376/Mailspring",
+      "sha": "7a8ab27168960f967c3b572b014edea6db729655",
+      "test": "app/spec/utils/imap-utf7-spec.ts",
+      "files": [
+        "app/spec/utils/imap-utf7-spec.ts",
+        "app/src/utils/imap-utf7.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-marktext": {
+    "sourceTask": {
+      "repo": "marktext/marktext",
+      "sha": "95a14e5c9b3049c465eeb8b01ac94bb7678cc845",
+      "test": "packages/muya/src/utils/__tests__/logger.spec.ts",
+      "files": [
+        "packages/muya/src/utils/__tests__/logger.spec.ts",
+        "packages/muya/src/utils/logger.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-meteor": {
+    "sourceTask": {
+      "repo": "meteor/meteor",
+      "sha": "d1411d25bc1cc2bc8db958bfc2835e62a7c308cd",
+      "test": "v3-docs/docs/.vitepress/check-theme-links.test.mjs",
+      "files": [
+        "v3-docs/docs/.vitepress/check-theme-links.test.mjs",
+        "v3-docs/docs/.vitepress/check-theme-links.mjs"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [],
+    "lock": "4f53cda18c2baa0c0354"
+  },
+  "node-unit-mockoon": {
+    "sourceTask": {
+      "repo": "mockoon/mockoon",
+      "sha": "69f6cdef1a732b2c29f7e05f652d7bd48c8a74c0",
+      "test": "packages/commons/test/specs/templating-utils.test.ts",
+      "files": [
+        "packages/commons/test/specs/templating-utils.test.ts",
+        "packages/commons/src/utils/templating-utils.ts"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-unit-mqttx": {
+    "sourceTask": {
+      "repo": "emqx/MQTTX",
+      "sha": "c4cd178d82870fcc083bba92afb05805004ed654",
+      "test": "cli/src/__tests__/utils/shouldRetryConnectionError.test.ts",
+      "files": [
+        "cli/src/__tests__/utils/shouldRetryConnectionError.test.ts",
+        "cli/src/utils/shouldRetryConnectionError.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-mullvadvpn-app": {
+    "sourceTask": {
+      "repo": "mullvad/mullvadvpn-app",
+      "sha": "a28986ada17e1bd49220cee4e7807748e550e2f2",
+      "test": "desktop/packages/mullvad-vpn/test/unit/account-number.spec.ts",
+      "files": [
+        "desktop/packages/mullvad-vpn/test/unit/account-number.spec.ts",
+        "desktop/packages/mullvad-vpn/src/shared/utils.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-nativescript": {
+    "sourceTask": {
+      "repo": "NativeScript/NativeScript",
+      "sha": "5911fbe4740e816279bce2c34d2ee44bd677ad92",
+      "test": "packages/core/utils/android-runtime-version.spec.ts",
+      "files": [
+        "packages/core/utils/android-runtime-version.spec.ts",
+        "packages/core/utils/android-runtime-version.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-nextchat": {
+    "sourceTask": {
+      "repo": "ChatGPTNextWeb/NextChat",
+      "sha": "1d3dc331512929a4b1d3e82354e72acce33b5c7a",
+      "test": "test/format-chunks.test.ts",
+      "files": [
+        "test/format-chunks.test.ts",
+        "app/utils/format.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-nocobase": {
+    "sourceTask": {
+      "repo": "nocobase/nocobase",
+      "sha": "af4a7a53fcbd4a89d8f9d2aa543304b1fde7e32a",
+      "test": "packages/plugins/app-plugin-scheduler/tests/client-format.test.ts",
+      "files": [
+        "packages/plugins/app-plugin-scheduler/tests/client-format.test.ts",
+        "packages/plugins/app-plugin-scheduler/client/pages/schedules/occurrence-text.ts",
+        "packages/plugins/app-plugin-scheduler/client/lib/schedule-state.ts",
+        "packages/plugins/app-plugin-scheduler/client/lib/format.ts"
+      ],
+      "runner": "vitest",
+      "packages": [
+        "cronstrue@2.61.0"
+      ]
+    },
+    "specs": [
+      "cronstrue@2.61.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "d7d7f7d951295b67ee06"
+  },
+  "node-unit-nocodb": {
+    "sourceTask": {
+      "repo": "nocodb/nocodb",
+      "sha": "bf74317f660ea4373659ac4591e432eab2e472e1",
+      "test": "packages/nocodb-sdk/src/lib/timezoneUtils.spec.ts",
+      "files": [
+        "packages/nocodb-sdk/src/lib/timezoneUtils.spec.ts",
+        "packages/nocodb-sdk/src/lib/timezoneUtils.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-nuxt": {
+    "sourceTask": {
+      "repo": "nuxt/nuxt",
+      "sha": "6769a251d1b4f11e7b5c898862bd575a29d357d5",
+      "test": "packages/nuxt/test/prefetch-util.test.ts",
+      "files": [
+        "packages/nuxt/test/prefetch-util.test.ts",
+        "packages/nuxt/src/app/internal/prefetch-util.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-nx": {
+    "sourceTask": {
+      "repo": "nrwl/nx",
+      "sha": "de268d8545f6f67c8a10efac698b1dcf5dfe80df",
+      "test": "packages/nx/src/utils/json.spec.ts",
+      "files": [
+        "packages/nx/src/utils/json.spec.ts",
+        "packages/nx/src/utils/json.ts",
+        "packages/nx/src/utils/code-frames.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "jsonc-parser@3.3.1",
+        "lines-and-columns@2.0.4",
+        "picocolors@1.1.1"
+      ]
+    },
+    "specs": [
+      "jsonc-parser@3.3.1",
+      "lines-and-columns@2.0.4",
+      "picocolors@1.1.1",
+      "vitest@3.2.4"
+    ],
+    "lock": "aa9da9b7a279dffe4a36"
+  },
+  "node-unit-open-webui": {
+    "sourceTask": {
+      "repo": "open-webui/open-webui",
+      "sha": "926f826eaef6179c092a936eede6c7363e425975",
+      "test": "src/lib/components/workspace/common/versionDiff.test.ts",
+      "files": [
+        "src/lib/components/workspace/common/versionDiff.test.ts",
+        "src/lib/components/workspace/common/versionDiff.ts",
+        "src/lib/components/chat/Messages/diff.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-openclaw": {
+    "sourceTask": {
+      "repo": "openclaw/openclaw",
+      "sha": "4fd7d7af0e748c882c863b56e3e44e7050974113",
+      "test": "src/test-utils/env.test.ts",
+      "files": [
+        "src/test-utils/env.test.ts",
+        "src/test-utils/env.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-outline": {
+    "sourceTask": {
+      "repo": "outline/outline",
+      "sha": "d3aab08d3d77cb0f2de305034921c0661565692d",
+      "test": "app/utils/emoji.test.ts",
+      "files": [
+        "app/utils/emoji.test.ts",
+        "app/utils/emoji.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-payload": {
+    "sourceTask": {
+      "repo": "payloadcms/payload",
+      "sha": "9402c414cfb0b4b863d52a8ad3b5e99bad2025f9",
+      "test": "packages/payload/src/utilities/unflatten.spec.ts",
+      "files": [
+        "packages/payload/src/utilities/unflatten.spec.ts",
+        "packages/payload/src/utilities/unflatten.ts",
+        "packages/payload/src/utilities/fieldPath.ts",
+        "packages/payload/src/utilities/unflattenData.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-picgo": {
+    "sourceTask": {
+      "repo": "Molunerfinn/PicGo",
+      "sha": "bf4069bd3bdbec9b33d43e37df6bc91265415d47",
+      "test": "src/__tests__/universal/utils/common.spec.ts",
+      "files": [
+        "src/__tests__/universal/utils/common.spec.ts",
+        "src/universal/utils/common.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-plane": {
+    "sourceTask": {
+      "repo": "makeplane/plane",
+      "sha": "723bb178f97b87e80a23df9eed134eb1388d7465",
+      "test": "packages/services/src/helpers/url.test.ts",
+      "files": [
+        "packages/services/src/helpers/url.test.ts",
+        "packages/services/src/helpers/url.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-puppeteer": {
+    "sourceTask": {
+      "repo": "puppeteer/puppeteer",
+      "sha": "d1ab44e96472b4d1b92b7f2209ad6e9c432d7a4b",
+      "test": "packages/puppeteer-core/src/util/encoding.test.ts",
+      "files": [
+        "packages/puppeteer-core/src/util/encoding.test.ts",
+        "packages/puppeteer-core/src/util/encoding.ts"
+      ],
+      "runner": "node",
+      "packages": [
+        "expect@29.7.0"
+      ]
+    },
+    "specs": [
+      "expect@29.7.0",
+      "tsx@4.20.6"
+    ],
+    "lock": "6159bdb8a73452cf2660"
+  },
+  "node-unit-quasar": {
+    "sourceTask": {
+      "repo": "quasarframework/quasar",
+      "sha": "7de7b9f8fd64848fa64b9dd5cb303ffa05e71f23",
+      "test": "ui/src/utils/is/is.test.js",
+      "files": [
+        "ui/src/utils/is/is.test.js",
+        "ui/src/utils/is/is.js"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-react-native": {
+    "sourceTask": {
+      "repo": "react/react-native",
+      "sha": "51ac72763683923a52bee79686ba2c9ac3338285",
+      "test": "packages/asset-utils/src/__tests__/AndroidPathUtils-test.js",
+      "files": [
+        "packages/asset-utils/src/__tests__/AndroidPathUtils-test.js",
+        "packages/asset-utils/src/AndroidPathUtils.js"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-refined-github": {
+    "sourceTask": {
+      "repo": "refined-github/refined-github",
+      "sha": "67bd94070b353bf493e905b4c3df6950f73dc39b",
+      "test": "source/helpers/feature-utils.test.ts",
+      "files": [
+        "source/helpers/feature-utils.test.ts",
+        "source/helpers/feature-utils.ts",
+        "source/helpers/p-utils.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-responsively-app": {
+    "sourceTask": {
+      "repo": "responsively-org/responsively-app",
+      "sha": "048d018de294791dab42e628269844dfb6471a0a",
+      "test": "desktop-app/src/renderer/components/DeviceManager/PreviewSuites/ManageSuitesTool/utils.test.ts",
+      "files": [
+        "desktop-app/src/renderer/components/DeviceManager/PreviewSuites/ManageSuitesTool/utils.test.ts",
+        "desktop-app/src/renderer/components/DeviceManager/PreviewSuites/ManageSuitesTool/utils.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "jsdom@26.1.0"
+      ],
+      "environment": "jsdom"
+    },
+    "specs": [
+      "jsdom@26.1.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "ec9256f83fe3969a0db8"
+  },
+  "node-unit-rocket-chat": {
+    "sourceTask": {
+      "repo": "RocketChat/Rocket.Chat",
+      "sha": "d97d125a29c4e8e979b9346ef95dbd73af66a883",
+      "test": "packages/ui-client/src/lib/dateFormat.spec.ts",
+      "files": [
+        "packages/ui-client/src/lib/dateFormat.spec.ts",
+        "packages/ui-client/src/lib/dateFormat.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "date-fns@4.1.0"
+      ]
+    },
+    "specs": [
+      "date-fns@4.1.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "64b6db04bd791ed0d025"
+  },
+  "node-unit-signal-desktop": {
+    "sourceTask": {
+      "repo": "signalapp/Signal-Desktop",
+      "sha": "01e59719454fec204b3f7902fb663d68419848c9",
+      "test": "scripts/utils/packFilesByDuration_test.mjs",
+      "files": [
+        "scripts/utils/packFilesByDuration_test.mjs",
+        "scripts/utils/packFilesByDuration.mjs"
+      ],
+      "runner": "mocha",
+      "packages": [
+        "chai@4.5.0"
+      ]
+    },
+    "specs": [
+      "chai@4.5.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "3a6c7312c83616dfe91c"
+  },
+  "node-unit-sim": {
+    "sourceTask": {
+      "repo": "simstudioai/sim",
+      "sha": "14d835fa3cb5a1680a6770fc85db25af62456402",
+      "test": "packages/utils/src/string.test.ts",
+      "files": [
+        "packages/utils/src/string.test.ts",
+        "packages/utils/src/string.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-storybook": {
+    "sourceTask": {
+      "repo": "storybookjs/storybook",
+      "sha": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
+      "test": "code/core/src/highlight/utils.test.ts",
+      "files": [
+        "code/core/src/highlight/utils.test.ts",
+        "code/core/src/highlight/utils.ts",
+        "code/core/src/highlight/icons.ts",
+        "code/core/src/highlight/constants.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-strapi": {
+    "sourceTask": {
+      "repo": "strapi/strapi",
+      "sha": "a8555e1bded71bd5b33734296c7a83a00bec0e57",
+      "test": "packages/core/utils/src/__tests__/hooks.test.ts",
+      "files": [
+        "packages/core/utils/src/__tests__/hooks.test.ts",
+        "packages/core/utils/src/hooks.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "lodash@4.17.21"
+      ],
+      "jestSpies": true
+    },
+    "specs": [
+      "lodash@4.17.21",
+      "vitest@3.2.4"
+    ],
+    "lock": "037c182244960eba3ef8"
+  },
+  "node-unit-supabase-docs": {
+    "sourceTask": {
+      "repo": "supabase/supabase",
+      "sha": "fa9594b21317f6042c389014d7e797224ba734a9",
+      "files": [
+        "apps/docs/lib/partials.utils.test.ts",
+        "apps/docs/lib/partials.utils.ts"
+      ],
+      "runner": "vitest",
+      "test": "apps/docs/lib/partials.utils.test.ts",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-superset": {
+    "sourceTask": {
+      "repo": "apache/superset",
+      "sha": "7a467326dcbf1bcad3bb1ac4aa3453ded1a3500b",
+      "test": "superset-frontend/src/utils/reducerUtils.test.ts",
+      "files": [
+        "superset-frontend/src/utils/reducerUtils.test.ts",
+        "superset-frontend/src/utils/reducerUtils.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "nanoid@3.3.8"
+      ]
+    },
+    "specs": [
+      "nanoid@3.3.8",
+      "vitest@3.2.4"
+    ],
+    "lock": "df98c5211dde821b56c9"
+  },
+  "node-unit-tabby": {
+    "sourceTask": {
+      "repo": "Eugeny/tabby",
+      "sha": "dc72f059410a5dd51bfd9ca40242abc9d04579ec",
+      "test": "tabby-ssh/test/sftpPublish.test.ts",
+      "files": [
+        "tabby-ssh/test/sftpPublish.test.ts",
+        "tabby-ssh/src/session/sftpPublish.ts"
+      ],
+      "runner": "node",
+      "packages": []
+    },
+    "specs": [
+      "tsx@4.20.6"
+    ],
+    "lock": "edfc9a0b6bfa356ca0b8"
+  },
+  "node-unit-teable": {
+    "sourceTask": {
+      "repo": "teableio/teable",
+      "sha": "1997791c012dc4cfc25ff0a0a4e808c2aaec8b8e",
+      "test": "packages/core/src/utils/date.spec.ts",
+      "files": [
+        "packages/core/src/utils/date.spec.ts",
+        "packages/core/src/utils/date.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": [
+        "dayjs@1.11.13"
+      ]
+    },
+    "specs": [
+      "dayjs@1.11.13",
+      "vitest@3.2.4"
+    ],
+    "lock": "ce11fd320a3ca6e3ba5d"
+  },
+  "node-unit-theia": {
+    "sourceTask": {
+      "repo": "eclipse-theia/theia",
+      "sha": "5e5144f81894b942fae93ec92c5b1048cb70d018",
+      "test": "packages/core/src/common/promise-util.spec.ts",
+      "files": [
+        "packages/core/src/common/promise-util.spec.ts",
+        "packages/core/src/common/promise-util.ts",
+        "packages/core/src/common/event.ts",
+        "packages/core/src/common/disposable.ts",
+        "packages/core/src/common/types.ts",
+        "packages/core/src/common/array-utils.ts",
+        "packages/core/src/common/prioritizeable.ts",
+        "packages/core/src/common/cancellation.ts"
+      ],
+      "runner": "mocha",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-tooljet": {
+    "sourceTask": {
+      "repo": "ToolJet/ToolJet",
+      "sha": "a439a40429013fa1010081b26efd88d278736ba3",
+      "test": "frontend/src/AppBuilder/Widgets/Navigation/__tests__/utils.spec.js",
+      "files": [
+        "frontend/src/AppBuilder/Widgets/Navigation/__tests__/utils.spec.js",
+        "frontend/src/AppBuilder/Widgets/Navigation/utils.js"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-trilium": {
+    "sourceTask": {
+      "repo": "TriliumNext/Trilium",
+      "sha": "66abb2a1158bd40d4af1e6ecf9d01a0c52228daa",
+      "test": "apps/client/src/utils/css-var.spec.ts",
+      "files": [
+        "apps/client/src/utils/css-var.spec.ts",
+        "apps/client/src/utils/css-var.ts"
+      ],
+      "runner": "vitest",
+      "packages": [
+        "jsdom@26.1.0"
+      ],
+      "environment": "jsdom"
+    },
+    "specs": [
+      "jsdom@26.1.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "ec9256f83fe3969a0db8"
+  },
+  "node-unit-ui": {
+    "sourceTask": {
+      "repo": "shadcn-ui/ui",
+      "sha": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+      "test": "packages/helpers/src/core/lower.test.ts",
+      "files": [
+        "packages/helpers/src/core/lower.test.ts",
+        "packages/helpers/src/core/test-utils.ts",
+        "packages/helpers/src/core/chat.ts",
+        "packages/helpers/src/core/lower.ts",
+        "packages/helpers/src/core/utils.ts",
+        "packages/helpers/src/core/stream.ts",
+        "packages/helpers/src/core/ids.ts",
+        "packages/helpers/src/core/writer.ts",
+        "packages/helpers/src/core/payloads.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-vscode": {
+    "sourceTask": {
+      "repo": "microsoft/vscode",
+      "sha": "3559324635beb4b6f039d0f8dbc3dcacea9c0519",
+      "test": "extensions/copilot/src/util/node/test/anomalyDetection.spec.ts",
+      "files": [
+        "extensions/copilot/src/util/node/test/anomalyDetection.spec.ts",
+        "extensions/copilot/src/util/common/anomalyDetection.ts"
+      ],
+      "runner": "vitest",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-vuepress": {
+    "sourceTask": {
+      "repo": "vuejs/vuepress",
+      "sha": "9fb4bb00925d9409e6732118e996411c6a82c85d",
+      "test": "packages/@vuepress/shared-utils/__tests__/removeNonCodeWrappedHTML.spec.ts",
+      "files": [
+        "packages/@vuepress/shared-utils/__tests__/removeNonCodeWrappedHTML.spec.ts",
+        "packages/@vuepress/shared-utils/src/removeNonCodeWrappedHTML.ts"
+      ],
+      "runner": "vitest-globals",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-unit-webdriverio": {
+    "sourceTask": {
+      "repo": "webdriverio/webdriverio",
+      "sha": "f50ab796927bf72a9f2fed3a13706b7ba7612ab3",
+      "test": "packages/wdio-logger/tests/utils.test.ts",
+      "files": [
+        "packages/wdio-logger/tests/utils.test.ts",
+        "packages/wdio-logger/src/utils.ts"
+      ],
+      "runner": "vitest",
+      "packages": [
+        "safe-regex2@5.0.0"
+      ]
+    },
+    "specs": [
+      "safe-regex2@5.0.0",
+      "vitest@3.2.4"
+    ],
+    "lock": "c35781b37936b5304bf0"
+  },
+  "node-unit-zettlr": {
+    "sourceTask": {
+      "repo": "Zettlr/Zettlr",
+      "sha": "141c02cf8f1d5560051016724036be59782325bf",
+      "test": "test/ignore-path.spec.ts",
+      "files": [
+        "test/ignore-path.spec.ts",
+        "source/common/util/ignore-path.ts"
+      ],
+      "runner": "mocha",
+      "packages": []
+    },
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-vite": {
+    "specs": [
+      "vite@6.1.0"
+    ],
+    "lock": "cb41d8328a61082b4e72"
+  },
+  "node-vitepress": {
+    "specs": [
+      "vitepress@1.6.4",
+      "vue@3.5.22"
+    ],
+    "lock": "d6f0516e6946d7ee7a58"
+  },
+  "node-vitest": {
+    "specs": [
+      "vitest@3.2.4"
+    ],
+    "lock": "65b81e5b1cc7988c75e7"
+  },
+  "node-vue2": {
+    "specs": [
+      "vue-server-renderer@2.7.16",
+      "vue@2.7.16"
+    ],
+    "lock": "84dd06dab3871a33f74d"
+  },
+  "node-vue3": {
+    "specs": [
+      "@vue/compiler-dom@3.5.22"
+    ],
+    "lock": "39d03748760c8d4df2c4"
+  },
+  "node-webpack": {
+    "specs": [
+      "webpack@5.102.1"
+    ],
+    "lock": "c65df24541590e0d60ee"
+  },
+  "node-webui-minifier": {
+    "files": [
+      "ui/webui/resources/tools/minify_js.js",
+      "ui/webui/resources/tools/tests/minify_js/foo.js",
+      "ui/webui/resources/tools/tests/minify_js/foo_expected.js",
+      "ui/webui/resources/tools/tests/minify_js/bar.js",
+      "ui/webui/resources/tools/tests/minify_js/bar_expected.js"
+    ],
+    "packages": [
+      "terser@5.37.0"
+    ]
+  },
+  "node-yarn": {
+    "specs": [
+      "yarn@1.22.22"
+    ],
+    "lock": "9cc11a1f5a53b16d4ada"
+  },
+  "node-zy-templates": {
+    "files": [
+      "src/App.vue",
+      "src/components/Film.vue",
+      "src/components/Play.vue",
+      "src/components/History.vue",
+      "src/components/Setting.vue"
+    ],
+    "packages": [
+      "vue@2.7.4",
+      "vue-template-compiler@2.7.4"
+    ]
+  }
+}

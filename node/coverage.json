@@ -1,0 +1,1525 @@
+{
+  "corpusSize": 149,
+  "publicCatalog": "https://github.com/marcpems/windows-node-perf-lab/tree/46729b06fb39cb795293787e653c5e8b281bbbb5/project-operations",
+  "completeCheckoutBuilds": 5,
+  "buildSubsteps": 3,
+  "upstreamUnitSubsets": 88,
+  "sourceFeatures": 5,
+  "packageProxies": 47,
+  "runtimeSelfTests": 1,
+  "syntheticControlsIncluded": 0,
+  "excludedAlternatives": {
+    "astro": "Replaced package task; astro-site selects the checked site operation.",
+    "supabase": "Companion package; a first-party docs test is the selected operation.",
+    "locale-twinkle-zh": "Supplementary locale check, not a separate catalog target.",
+    "format-catalogs": "Supplementary formatter check, not a separate catalog target.",
+    "build-fluent-reader": "Full renderer build not matched across architectures; selected main/preload substep instead.",
+    "build-zy-player": "Complete bundle needs Electron installation; selected template compilation instead."
+  },
+  "targets": [
+    {
+      "operation": "angular",
+      "kind": "package-proxy",
+      "id": "node-angular",
+      "reason": null,
+      "packages": [
+        "@angular/compiler@19.2.15"
+      ],
+      "target": "angular/angular"
+    },
+    {
+      "operation": "antd",
+      "kind": "package-proxy",
+      "id": "node-antd",
+      "reason": null,
+      "packages": [
+        "antd@5.27.4",
+        "react@18.3.1",
+        "react-dom@18.3.1"
+      ],
+      "target": "ant-design/ant-design"
+    },
+    {
+      "operation": "astro-site",
+      "kind": "package-proxy",
+      "id": "node-astro-site",
+      "reason": null,
+      "packages": [
+        "astro@5.14.4"
+      ],
+      "target": "withastro/astro"
+    },
+    {
+      "operation": "axios",
+      "kind": "package-proxy",
+      "id": "node-axios",
+      "reason": null,
+      "packages": [
+        "axios@1.12.2"
+      ],
+      "target": "axios/axios"
+    },
+    {
+      "operation": "babel",
+      "kind": "package-proxy",
+      "id": "node-babel",
+      "reason": null,
+      "packages": [
+        "@babel/core@7.28.4",
+        "@babel/plugin-transform-typescript@7.28.0"
+      ],
+      "target": "babel/babel"
+    },
+    {
+      "operation": "bootstrap",
+      "kind": "package-proxy",
+      "id": "node-bootstrap",
+      "reason": null,
+      "packages": [
+        "bootstrap@5.3.8",
+        "sass@1.93.2"
+      ],
+      "target": "twbs/bootstrap"
+    },
+    {
+      "operation": "build-caprine",
+      "kind": "checkout-build",
+      "id": "node-build-caprine",
+      "reason": null,
+      "source": "https://github.com/sindresorhus/caprine",
+      "revision": "c3cbcf94e0c2f964fc9a709a8192625e57ce5206",
+      "target": "sindresorhus/caprine"
+    },
+    {
+      "operation": "build-darkreader",
+      "kind": "checkout-build",
+      "id": "node-build-darkreader",
+      "reason": null,
+      "source": "https://github.com/darkreader/darkreader",
+      "revision": "1ab90eb5527522c72f5535a33428113e28fb4bf9",
+      "target": "darkreader/darkreader"
+    },
+    {
+      "operation": "build-drawdb",
+      "kind": "checkout-build",
+      "id": "node-build-drawdb",
+      "reason": null,
+      "source": "https://github.com/drawdb-io/drawdb",
+      "revision": "cc2a1a310f1a904eaec12f6f020c1626d8668734",
+      "target": "drawdb-io/drawdb"
+    },
+    {
+      "operation": "build-fluent-processes",
+      "kind": "build-substep",
+      "id": "node-build-fluent-processes",
+      "reason": null,
+      "source": "https://github.com/yang991178/fluent-reader",
+      "revision": "5912070309759eff37204a5046caba3c780fa4c0",
+      "target": "yang991178/fluent-reader"
+    },
+    {
+      "operation": "build-uptime-kuma",
+      "kind": "checkout-build",
+      "id": "node-build-uptime-kuma",
+      "reason": null,
+      "source": "https://github.com/louislam/uptime-kuma",
+      "revision": "ddbf68609cb76b0f85736ccbcf5683a2e4b9b442",
+      "target": "louislam/uptime-kuma"
+    },
+    {
+      "operation": "build-webtorrent-desktop",
+      "kind": "checkout-build",
+      "id": "node-build-webtorrent-desktop",
+      "reason": null,
+      "source": "https://github.com/webtorrent/webtorrent-desktop",
+      "revision": "6b671e8dfccf092ed49ae2a8cc2d171e1c6eec3b",
+      "target": "webtorrent/webtorrent-desktop"
+    },
+    {
+      "operation": "chart",
+      "kind": "package-proxy",
+      "id": "node-chart",
+      "reason": null,
+      "packages": [
+        "chart.js@4.5.0",
+        "@napi-rs/canvas@1.2.0"
+      ],
+      "target": "chartjs/Chart.js"
+    },
+    {
+      "operation": "echarts",
+      "kind": "package-proxy",
+      "id": "node-echarts",
+      "reason": null,
+      "packages": [
+        "echarts@5.6.0"
+      ],
+      "target": "apache/echarts"
+    },
+    {
+      "operation": "express",
+      "kind": "package-proxy",
+      "id": "node-express",
+      "reason": null,
+      "packages": [
+        "express@5.1.0"
+      ],
+      "target": "expressjs/express"
+    },
+    {
+      "operation": "fastify",
+      "kind": "package-proxy",
+      "id": "node-fastify",
+      "reason": null,
+      "packages": [
+        "fastify@5.6.1"
+      ],
+      "target": "fastify/fastify"
+    },
+    {
+      "operation": "feature-blockbench",
+      "kind": "source-feature",
+      "id": "node-feature-blockbench",
+      "reason": null,
+      "source": "https://github.com/JannisX11/blockbench",
+      "revision": "0602f263ae3b9b0377b2614e7d86a29dbe0e8ee6",
+      "target": "JannisX11/blockbench",
+      "task": "Parse 240 modeling configuration values with Blockbench\u2019s YAML reader"
+    },
+    {
+      "operation": "feature-locale",
+      "kind": "source-feature",
+      "id": "node-feature-locale",
+      "reason": null,
+      "source": "https://github.com/Mintplex-Labs/anything-llm",
+      "revision": "b01447009150507ae0cfd1304e3492fcaf2a92d8",
+      "target": "Mintplex-Labs/anything-llm",
+      "task": "Validate and cache locale/time zones in the server request metadata cache"
+    },
+    {
+      "operation": "feature-lx-lyrics",
+      "kind": "source-feature",
+      "id": "node-feature-lx-lyrics",
+      "reason": null,
+      "source": "https://github.com/lyswhut/lx-music-desktop",
+      "revision": "84b463818107c13933505d937519f3554225f537",
+      "target": "lyswhut/lx-music-desktop",
+      "task": "Decode named entities in music/lyrics display strings"
+    },
+    {
+      "operation": "feature-pear-lyrics",
+      "kind": "source-feature",
+      "id": "node-feature-pear-lyrics",
+      "reason": null,
+      "source": "https://github.com/pear-devs/pear-desktop",
+      "revision": "37c3cb35519074a32822d79bba8ea2897c712afe",
+      "target": "pear-devs/pear-desktop",
+      "task": "Parse 120 timestamped LRC lyric lines and validate the final timestamp"
+    },
+    {
+      "operation": "feature-twinkle-volume",
+      "kind": "source-feature",
+      "id": "node-feature-twinkle-volume",
+      "reason": null,
+      "source": "https://github.com/xanderfrangos/twinkle-tray",
+      "revision": "4498f927ecc0b67971ea97821b78026544e129a9",
+      "target": "xanderfrangos/twinkle-tray",
+      "task": "Convert between slider percentages and raw DDC values using the application\u2019s volume mapping"
+    },
+    {
+      "operation": "ionic",
+      "kind": "package-proxy",
+      "id": "node-ionic",
+      "reason": null,
+      "packages": [
+        "@ionic/core@8.7.5"
+      ],
+      "target": "ionic-team/ionic-framework"
+    },
+    {
+      "operation": "jest",
+      "kind": "package-proxy",
+      "id": "node-jest",
+      "reason": null,
+      "packages": [
+        "jest@29.7.0"
+      ],
+      "target": "jestjs/jest"
+    },
+    {
+      "operation": "jupyter",
+      "kind": "package-proxy",
+      "id": "node-jupyter",
+      "reason": null,
+      "packages": [
+        "@jupyterlab/nbformat@4.4.10"
+      ],
+      "target": "jupyterlab/jupyterlab"
+    },
+    {
+      "operation": "mermaid",
+      "kind": "package-proxy",
+      "id": "node-mermaid",
+      "reason": null,
+      "packages": [
+        "mermaid@11.12.0"
+      ],
+      "target": "mermaid-js/mermaid"
+    },
+    {
+      "operation": "monaco",
+      "kind": "package-proxy",
+      "id": "node-monaco",
+      "reason": null,
+      "packages": [
+        "monaco-editor@0.52.2"
+      ],
+      "target": "microsoft/monaco-editor"
+    },
+    {
+      "operation": "mongoose",
+      "kind": "package-proxy",
+      "id": "node-mongoose",
+      "reason": null,
+      "packages": [
+        "mongoose@8.19.1"
+      ],
+      "target": "Automattic/mongoose"
+    },
+    {
+      "operation": "mui",
+      "kind": "package-proxy",
+      "id": "node-mui",
+      "reason": null,
+      "packages": [
+        "@mui/material@6.4.12",
+        "@emotion/react@11.14.0",
+        "@emotion/styled@11.14.1",
+        "react@18.3.1",
+        "react-dom@18.3.1"
+      ],
+      "target": "mui/material-ui"
+    },
+    {
+      "operation": "n8n",
+      "kind": "package-proxy",
+      "id": "node-n8n",
+      "reason": null,
+      "packages": [
+        "n8n-workflow@1.113.0"
+      ],
+      "target": "n8n-io/n8n"
+    },
+    {
+      "operation": "nestjs",
+      "kind": "package-proxy",
+      "id": "node-nestjs",
+      "reason": null,
+      "packages": [
+        "@nestjs/common@11.1.6",
+        "@nestjs/core@11.1.6",
+        "rxjs@7.8.2",
+        "reflect-metadata@0.2.2"
+      ],
+      "target": "nestjs/nest"
+    },
+    {
+      "operation": "next",
+      "kind": "package-proxy",
+      "id": "node-next",
+      "reason": null,
+      "packages": [
+        "next@14.2.33",
+        "react@18.3.1",
+        "react-dom@18.3.1"
+      ],
+      "target": "vercel/next.js"
+    },
+    {
+      "operation": "nodecore",
+      "kind": "runtime-self-test",
+      "id": "node-nodecore",
+      "reason": null,
+      "packages": [],
+      "target": "nodejs/node"
+    },
+    {
+      "operation": "parcel",
+      "kind": "package-proxy",
+      "id": "node-parcel",
+      "reason": null,
+      "packages": [
+        "@parcel/diagnostic@2.15.4"
+      ],
+      "target": "parcel-bundler/parcel"
+    },
+    {
+      "operation": "pm2",
+      "kind": "package-proxy",
+      "id": "node-pm2",
+      "reason": null,
+      "packages": [
+        "pm2@6.0.13"
+      ],
+      "target": "Unitech/pm2"
+    },
+    {
+      "operation": "pnpm",
+      "kind": "package-proxy",
+      "id": "node-pnpm",
+      "reason": null,
+      "packages": [
+        "pnpm@10.18.2"
+      ],
+      "target": "pnpm/pnpm"
+    },
+    {
+      "operation": "prettier",
+      "kind": "package-proxy",
+      "id": "node-prettier",
+      "reason": null,
+      "packages": [
+        "prettier@3.6.2"
+      ],
+      "target": "prettier/prettier"
+    },
+    {
+      "operation": "prisma",
+      "kind": "package-proxy",
+      "id": "node-prisma",
+      "reason": null,
+      "packages": [
+        "@prisma/internals@6.17.1"
+      ],
+      "target": "prisma/orm"
+    },
+    {
+      "operation": "react",
+      "kind": "package-proxy",
+      "id": "node-react",
+      "reason": null,
+      "packages": [
+        "react@18.3.1",
+        "react-dom@18.3.1"
+      ],
+      "target": "react/react"
+    },
+    {
+      "operation": "red",
+      "kind": "package-proxy",
+      "id": "node-red",
+      "reason": null,
+      "packages": [
+        "@node-red/util@4.1.0"
+      ],
+      "target": "node-red/node-red"
+    },
+    {
+      "operation": "remix",
+      "kind": "package-proxy",
+      "id": "node-remix",
+      "reason": null,
+      "packages": [
+        "@remix-run/node@2.17.0"
+      ],
+      "target": "remix-run/remix"
+    },
+    {
+      "operation": "router",
+      "kind": "package-proxy",
+      "id": "node-router",
+      "reason": null,
+      "packages": [
+        "react-router@7.9.4",
+        "react@19.1.1",
+        "react-dom@19.1.1"
+      ],
+      "target": "remix-run/react-router"
+    },
+    {
+      "operation": "sequelize",
+      "kind": "package-proxy",
+      "id": "node-sequelize",
+      "reason": null,
+      "packages": [
+        "sequelize@6.37.7"
+      ],
+      "target": "sequelize/sequelize"
+    },
+    {
+      "operation": "socketio",
+      "kind": "package-proxy",
+      "id": "node-socketio",
+      "reason": null,
+      "packages": [
+        "socket.io@4.8.1",
+        "socket.io-client@4.8.1"
+      ],
+      "target": "socketio/socket.io"
+    },
+    {
+      "operation": "svelte",
+      "kind": "package-proxy",
+      "id": "node-svelte",
+      "reason": null,
+      "packages": [
+        "svelte@5.39.6"
+      ],
+      "target": "sveltejs/svelte"
+    },
+    {
+      "operation": "tailwind",
+      "kind": "package-proxy",
+      "id": "node-tailwind",
+      "reason": null,
+      "packages": [
+        "tailwindcss@4.1.14"
+      ],
+      "target": "tailwindlabs/tailwindcss"
+    },
+    {
+      "operation": "tanquery",
+      "kind": "package-proxy",
+      "id": "node-tanquery",
+      "reason": null,
+      "packages": [
+        "@tanstack/query-core@5.90.5"
+      ],
+      "target": "TanStack/query"
+    },
+    {
+      "operation": "tantable",
+      "kind": "package-proxy",
+      "id": "node-tantable",
+      "reason": null,
+      "packages": [
+        "@tanstack/table-core@8.21.3"
+      ],
+      "target": "TanStack/table"
+    },
+    {
+      "operation": "tauri",
+      "kind": "package-proxy",
+      "id": "node-tauri",
+      "reason": null,
+      "packages": [
+        "@tauri-apps/api@2.8.0"
+      ],
+      "target": "tauri-apps/tauri"
+    },
+    {
+      "operation": "three",
+      "kind": "package-proxy",
+      "id": "node-three",
+      "reason": null,
+      "packages": [
+        "three@0.180.0"
+      ],
+      "target": "mrdoob/three.js"
+    },
+    {
+      "operation": "trpc",
+      "kind": "package-proxy",
+      "id": "node-trpc",
+      "reason": null,
+      "packages": [
+        "@trpc/server@11.6.0"
+      ],
+      "target": "trpc/trpc"
+    },
+    {
+      "operation": "typeorm",
+      "kind": "package-proxy",
+      "id": "node-typeorm",
+      "reason": null,
+      "packages": [
+        "typeorm@0.3.27",
+        "sql.js@1.13.0",
+        "reflect-metadata@0.2.2"
+      ],
+      "target": "typeorm/typeorm"
+    },
+    {
+      "operation": "typescript",
+      "kind": "package-proxy",
+      "id": "node-typescript",
+      "reason": null,
+      "packages": [
+        "typescript@5.9.3"
+      ],
+      "target": "microsoft/TypeScript"
+    },
+    {
+      "operation": "unit-affine",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-affine",
+      "reason": null,
+      "source": "https://github.com/toeverything/AFFiNE",
+      "revision": "92fa91066c50a46dda955417de9ab2e27569ed9b",
+      "target": "toeverything/AFFiNE",
+      "task": "packages/common/infra/src/utils/__tests__/async-lock.spec.ts"
+    },
+    {
+      "operation": "unit-altair",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-altair",
+      "reason": null,
+      "source": "https://github.com/altair-graphql/altair",
+      "revision": "2deae0675ebf170e0bc8eac743de609a1c7dd07d",
+      "target": "altair-graphql/altair",
+      "task": "packages/altair-core/src/utils/dot-notation.spec.ts"
+    },
+    {
+      "operation": "unit-angular-cli",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-angular-cli",
+      "reason": null,
+      "source": "https://github.com/angular/angular-cli",
+      "revision": "1e4b0960d804c7b70f9eacb6fc01206cd90864c2",
+      "target": "angular/angular-cli",
+      "task": "packages/angular/build/src/utils/debug-id_spec.ts"
+    },
+    {
+      "operation": "unit-appsmith",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-appsmith",
+      "reason": null,
+      "source": "https://github.com/appsmithorg/appsmith",
+      "revision": "1102c1735f890c27dcef8fa245492c6847fb310a",
+      "target": "appsmithorg/appsmith",
+      "task": "app/client/src/utils/autoHeight/reflow.test.ts"
+    },
+    {
+      "operation": "unit-backstage",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-backstage",
+      "reason": null,
+      "source": "https://github.com/backstage/backstage",
+      "revision": "3e7b88dd5439be33672b146831f49c8d5a98b3da",
+      "target": "backstage/backstage",
+      "task": "packages/ui/src/utils/selectableCollection.test.ts"
+    },
+    {
+      "operation": "unit-beekeeper-studio",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-beekeeper-studio",
+      "reason": null,
+      "source": "https://github.com/beekeeper-studio/beekeeper-studio",
+      "revision": "f62d7f0aba17f4e72bf093c24ca734510afd9478",
+      "target": "beekeeper-studio/beekeeper-studio",
+      "task": "apps/ui-kit/tests/unit/tree/tree.spec.ts"
+    },
+    {
+      "operation": "unit-bruno",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-bruno",
+      "reason": null,
+      "source": "https://github.com/usebruno/bruno",
+      "revision": "7ebed64e74b37c0495c12f96e82c41ddc2768f50",
+      "target": "usebruno/bruno",
+      "task": "packages/bruno-lang/v2/tests/utils.spec.js"
+    },
+    {
+      "operation": "unit-budibase",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-budibase",
+      "reason": null,
+      "source": "https://github.com/Budibase/budibase",
+      "revision": "b75dcf2100b5fb7ba7687327f0cdaaeda5f59a1b",
+      "target": "Budibase/budibase",
+      "task": "packages/frontend-core/src/utils/aiTools.test.ts"
+    },
+    {
+      "operation": "unit-calbooker",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-calbooker",
+      "reason": null,
+      "source": "https://github.com/calcom/cal.diy",
+      "revision": "ae027bb70e694e2d2c44569f398d6cbcee0389b1",
+      "target": "calcom/cal.diy",
+      "task": "packages/features/bookings/Booker/utils/areDifferentValidMonths.test.ts"
+    },
+    {
+      "operation": "unit-cc-haha",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-cc-haha",
+      "reason": null,
+      "source": "https://github.com/NanmiCoder/cc-haha",
+      "revision": "f0f124f457920679a92ef0bcfe00edb99e785318",
+      "target": "NanmiCoder/cc-haha",
+      "task": "desktop/src/lib/trace/formatters.test.ts"
+    },
+    {
+      "operation": "unit-chatwoot",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-chatwoot",
+      "reason": null,
+      "source": "https://github.com/chatwoot/chatwoot",
+      "revision": "06e6bf2bd041ae6e2fa5236b1c87d8ce349c92a0",
+      "target": "chatwoot/chatwoot",
+      "task": "app/javascript/shared/helpers/specs/MessageFormatter.spec.js"
+    },
+    {
+      "operation": "unit-clients",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-clients",
+      "reason": null,
+      "source": "https://github.com/bitwarden/clients",
+      "revision": "0c699a580e264d95aa70b005941ff3140041f546",
+      "target": "bitwarden/clients",
+      "task": "libs/platform/src/util.spec.ts"
+    },
+    {
+      "operation": "unit-codepilot",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-codepilot",
+      "reason": null,
+      "source": "https://github.com/op7418/CodePilot",
+      "revision": "65b3b4cdad84302bbc45399b06f351bf709ce4e6",
+      "target": "op7418/CodePilot",
+      "task": "src/__tests__/unit/tray-menu-labels.test.ts"
+    },
+    {
+      "operation": "unit-components",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-components",
+      "reason": null,
+      "source": "https://github.com/angular/components",
+      "revision": "ae4e993c906a8ce860049757548895353d954f71",
+      "target": "angular/components",
+      "task": "src/cdk/drag-drop/drag-utils.spec.ts"
+    },
+    {
+      "operation": "unit-create-react-app",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-create-react-app",
+      "reason": null,
+      "source": "https://github.com/react/create-react-app",
+      "revision": "6254386531d263688ccfa542d0e628fbc0de0b28",
+      "target": "react/create-react-app",
+      "task": "packages/react-dev-utils/__tests__/getPublicUrlOrPath.test.js"
+    },
+    {
+      "operation": "unit-cypress",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-cypress",
+      "reason": null,
+      "source": "https://github.com/cypress-io/cypress",
+      "revision": "e736e9fdf20799edcd8ffc30d730ed0ff27e0779",
+      "target": "cypress-io/cypress",
+      "task": "cli/test/lib/tap/render-format.spec.ts"
+    },
+    {
+      "operation": "unit-desktop",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-desktop",
+      "reason": null,
+      "source": "https://github.com/desktop/desktop",
+      "revision": "b668ecbac86e2b73a393c3ea1c45ef4044159a17",
+      "target": "desktop/desktop",
+      "task": "app/test/unit/format-duration-test.ts"
+    },
+    {
+      "operation": "unit-dify",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-dify",
+      "reason": null,
+      "source": "https://github.com/langgenius/dify",
+      "revision": "3358a6858e1220c50809f8bfbf4b85fbd01cb500",
+      "target": "langgenius/dify",
+      "task": "web/utils/clipboard.spec.ts"
+    },
+    {
+      "operation": "unit-directus",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-directus",
+      "reason": null,
+      "source": "https://github.com/directus/directus",
+      "revision": "4856582eec1ea426f115b79a875c44c819fe0b9d",
+      "target": "directus/directus",
+      "task": "api/src/utils/url.test.ts"
+    },
+    {
+      "operation": "unit-docsify",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-docsify",
+      "reason": null,
+      "source": "https://github.com/docsifyjs/docsify",
+      "revision": "0e0cd50b326042d37b1f613eb654434c5db0e2df",
+      "target": "docsifyjs/docsify",
+      "task": "test/unit/core-util.test.js"
+    },
+    {
+      "operation": "unit-docusaurus",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-docusaurus",
+      "reason": null,
+      "source": "https://github.com/meta/docusaurus",
+      "revision": "f42dfa23cabe9be61a8e408779114bc2f424e587",
+      "target": "meta/docusaurus",
+      "task": "packages/docusaurus-utils/src/__tests__/jsUtils.test.ts"
+    },
+    {
+      "operation": "unit-drawio-desktop",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-drawio-desktop",
+      "reason": null,
+      "source": "https://github.com/jgraph/drawio-desktop",
+      "revision": "5e8406789216bed8f043bc503f4927b4034d7a71",
+      "target": "jgraph/drawio-desktop",
+      "task": "src/test/update-mode.test.js"
+    },
+    {
+      "operation": "unit-electerm",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-electerm",
+      "reason": null,
+      "source": "https://github.com/electerm/electerm",
+      "revision": "69950bf64ac175220d0b1faa4624c03f47a63295",
+      "target": "electerm/electerm",
+      "task": "src/test/unit-ci/version-compare.spec.js"
+    },
+    {
+      "operation": "unit-electron",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-electron",
+      "reason": null,
+      "source": "https://github.com/electron/electron",
+      "revision": "b5e057bafe526dea89ee79d024da6bce638dbe18",
+      "target": "electron/electron",
+      "task": "script/benchmarks/test/stats.test.mts"
+    },
+    {
+      "operation": "unit-excalidraw",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-excalidraw",
+      "reason": null,
+      "source": "https://github.com/excalidraw/excalidraw",
+      "revision": "a0d99e7191a5a0c6c08268c7a3742a36bb5c0fe6",
+      "target": "excalidraw/excalidraw",
+      "task": "packages/excalidraw/components/TTDDialog/utils/mermaidValidation.test.ts"
+    },
+    {
+      "operation": "unit-expo",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-expo",
+      "reason": null,
+      "source": "https://github.com/expo/expo",
+      "revision": "87667e3bb7a0e90f0d69abbe0f75a6a56257b387",
+      "target": "expo/expo",
+      "task": "packages/@expo/cli/src/utils/__tests__/net-test.ts"
+    },
+    {
+      "operation": "unit-ferdium-app",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-ferdium-app",
+      "reason": null,
+      "source": "https://github.com/ferdium/ferdium-app",
+      "revision": "deabf8308f37cde7d9baba5729f90d885fab3341",
+      "target": "ferdium/ferdium-app",
+      "task": "test/jsUtils.test.ts"
+    },
+    {
+      "operation": "unit-fiddle",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-fiddle",
+      "reason": null,
+      "source": "https://github.com/electron/fiddle",
+      "revision": "9c1d4367c87a64835ac0d363e46e6710be497edf",
+      "target": "electron/fiddle",
+      "task": "packages/app/src/fiddle/versions.test.ts"
+    },
+    {
+      "operation": "unit-firecrawl",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-firecrawl",
+      "reason": null,
+      "source": "https://github.com/firecrawl/firecrawl",
+      "revision": "73aea360cd271c5b55a24634995c277a61e6a2b9",
+      "target": "firecrawl/firecrawl",
+      "task": "apps/api/src/lib/image-formats.test.ts"
+    },
+    {
+      "operation": "unit-flowise",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-flowise",
+      "reason": null,
+      "source": "https://github.com/FlowiseAI/Flowise",
+      "revision": "9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb",
+      "target": "FlowiseAI/Flowise",
+      "task": "packages/agentflow/src/core/utils/variableUtils.test.ts"
+    },
+    {
+      "operation": "unit-formbricks",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-formbricks",
+      "reason": null,
+      "source": "https://github.com/formbricks/formbricks",
+      "revision": "8244052b68fa995a38c4d41d20ee99d0f2e55522",
+      "target": "formbricks/formbricks",
+      "task": "apps/web/lib/utils/strings.test.ts"
+    },
+    {
+      "operation": "unit-freecodecamp",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-freecodecamp",
+      "reason": null,
+      "source": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "revision": "0ecad898e64b4553ff625f9c9d7d14d642cf296b",
+      "target": "freeCodeCamp/freeCodeCamp",
+      "task": "api/src/utils/normalize.test.ts"
+    },
+    {
+      "operation": "unit-gatsby",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-gatsby",
+      "reason": null,
+      "source": "https://github.com/gatsbyjs/gatsby",
+      "revision": "0ac6c88a72c4dfd4d541e3ac43c664343e8e15b6",
+      "target": "gatsbyjs/gatsby",
+      "task": "packages/gatsby/src/utils/__tests__/mett.ts"
+    },
+    {
+      "operation": "unit-ghost",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-ghost",
+      "reason": null,
+      "source": "https://github.com/TryGhost/Ghost",
+      "revision": "a6a9ba9806af97a3e4b0e46e6b425d7560b19411",
+      "target": "TryGhost/Ghost",
+      "task": "clients/portal/test/utils/is-ios.test.ts"
+    },
+    {
+      "operation": "unit-grafana",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-grafana",
+      "reason": null,
+      "source": "https://github.com/grafana/grafana",
+      "revision": "e09ef249c60d25e6f2786122ec5cd606f9c9c44b",
+      "target": "grafana/grafana",
+      "task": "public/app/core/utils/dag.test.ts"
+    },
+    {
+      "operation": "unit-homepage",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-homepage",
+      "reason": null,
+      "source": "https://github.com/gethomepage/homepage",
+      "revision": "a0cbe92a505f8bccc50a4f1ab8e7d3c94664cea0",
+      "target": "gethomepage/homepage",
+      "task": "src/utils/highlights.test.js"
+    },
+    {
+      "operation": "unit-hoppscotch",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-hoppscotch",
+      "reason": null,
+      "source": "https://github.com/hoppscotch/hoppscotch",
+      "revision": "6177eae1875ea4cc8fc46604d65bf85478912d85",
+      "target": "hoppscotch/hoppscotch",
+      "task": "packages/hoppscotch-common/src/helpers/utils/__tests__/valid.spec.js"
+    },
+    {
+      "operation": "unit-immich",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-immich",
+      "reason": null,
+      "source": "https://github.com/immich-app/immich",
+      "revision": "b4b0f78a5955200a0cbb0c210abed17579f74695",
+      "target": "immich-app/immich",
+      "task": "web/src/lib/utils/byte-units.spec.ts"
+    },
+    {
+      "operation": "unit-insomnia",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-insomnia",
+      "reason": null,
+      "source": "https://github.com/Kong/insomnia",
+      "revision": "95127d9f384324940383c0a86ed1d077d5701d7f",
+      "target": "Kong/insomnia",
+      "task": "packages/insomnia/src/ui/utils/mock-route.test.ts"
+    },
+    {
+      "operation": "unit-joplin",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-joplin",
+      "reason": null,
+      "source": "https://github.com/laurent22/joplin",
+      "revision": "c22ff6cc14d43844baf8f8f78e16769c967c762e",
+      "target": "laurent22/joplin",
+      "task": "packages/utils/url.test.ts"
+    },
+    {
+      "operation": "unit-kibana",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-kibana",
+      "reason": null,
+      "source": "https://github.com/elastic/kibana",
+      "revision": "11dbb177e6c8c2195cc1af814e0854830a344067",
+      "target": "elastic/kibana",
+      "task": "packages/kbn-eslint-plugin-i18n/helpers/utils.test.ts"
+    },
+    {
+      "operation": "unit-kit",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-kit",
+      "reason": null,
+      "source": "https://github.com/sveltejs/kit",
+      "revision": "eca36e941edf5eece3f9cb7965c53cd5760855fb",
+      "target": "sveltejs/kit",
+      "task": "packages/kit/src/utils/shared-iterator.spec.js"
+    },
+    {
+      "operation": "unit-langfuse",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-langfuse",
+      "reason": null,
+      "source": "https://github.com/langfuse/langfuse",
+      "revision": "969a060d200e6a6b9edd133dd1c3d9ff3fbffc99",
+      "target": "langfuse/langfuse",
+      "task": "packages/shared/src/utils/stringChecks.test.ts"
+    },
+    {
+      "operation": "unit-lepton",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-lepton",
+      "reason": null,
+      "source": "https://github.com/hackjutsu/Lepton",
+      "revision": "64b0890cf3719a396d9b4b496c813a8b79b378d0",
+      "target": "hackjutsu/Lepton",
+      "task": "tests/utilities/parser.test.js"
+    },
+    {
+      "operation": "unit-lerna",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-lerna",
+      "reason": null,
+      "source": "https://github.com/lerna/lerna",
+      "revision": "bf288f73e78b66f458cf6d02a137a592bd1542ad",
+      "target": "lerna/lerna",
+      "task": "libs/core/src/lib/glob-utils/__tests__/is-glob.spec.ts"
+    },
+    {
+      "operation": "unit-lobehub",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-lobehub",
+      "reason": null,
+      "source": "https://github.com/lobehub/lobehub",
+      "revision": "b82cd247c0edb20be352969afcbcc95169ac0c8f",
+      "target": "lobehub/lobehub",
+      "task": "src/utils/gitignore.test.ts"
+    },
+    {
+      "operation": "unit-lobsterai",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-lobsterai",
+      "reason": null,
+      "source": "https://github.com/netease-youdao/LobsterAI",
+      "revision": "a3a2aad72ed705edae00e8fa921176ab171db39e",
+      "target": "netease-youdao/LobsterAI",
+      "task": "src/renderer/utils/imageDisplaySize.test.ts"
+    },
+    {
+      "operation": "unit-logseq",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-logseq",
+      "reason": null,
+      "source": "https://github.com/logseq/logseq",
+      "revision": "948163bf2c105e76c128c84988cf2106b716a26a",
+      "target": "logseq/logseq",
+      "task": "scripts/test/logseq/logseq-electron-op-sim.test.cjs"
+    },
+    {
+      "operation": "unit-mailspring",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-mailspring",
+      "reason": null,
+      "source": "https://github.com/Foundry376/Mailspring",
+      "revision": "7a8ab27168960f967c3b572b014edea6db729655",
+      "target": "Foundry376/Mailspring",
+      "task": "app/spec/utils/imap-utf7-spec.ts"
+    },
+    {
+      "operation": "unit-marktext",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-marktext",
+      "reason": null,
+      "source": "https://github.com/marktext/marktext",
+      "revision": "95a14e5c9b3049c465eeb8b01ac94bb7678cc845",
+      "target": "marktext/marktext",
+      "task": "packages/muya/src/utils/__tests__/logger.spec.ts"
+    },
+    {
+      "operation": "unit-meteor",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-meteor",
+      "reason": null,
+      "source": "https://github.com/meteor/meteor",
+      "revision": "d1411d25bc1cc2bc8db958bfc2835e62a7c308cd",
+      "target": "meteor/meteor",
+      "task": "v3-docs/docs/.vitepress/check-theme-links.test.mjs"
+    },
+    {
+      "operation": "unit-mockoon",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-mockoon",
+      "reason": null,
+      "source": "https://github.com/mockoon/mockoon",
+      "revision": "69f6cdef1a732b2c29f7e05f652d7bd48c8a74c0",
+      "target": "mockoon/mockoon",
+      "task": "packages/commons/test/specs/templating-utils.test.ts"
+    },
+    {
+      "operation": "unit-mqttx",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-mqttx",
+      "reason": null,
+      "source": "https://github.com/emqx/MQTTX",
+      "revision": "c4cd178d82870fcc083bba92afb05805004ed654",
+      "target": "emqx/MQTTX",
+      "task": "cli/src/__tests__/utils/shouldRetryConnectionError.test.ts"
+    },
+    {
+      "operation": "unit-mullvadvpn-app",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-mullvadvpn-app",
+      "reason": null,
+      "source": "https://github.com/mullvad/mullvadvpn-app",
+      "revision": "a28986ada17e1bd49220cee4e7807748e550e2f2",
+      "target": "mullvad/mullvadvpn-app",
+      "task": "desktop/packages/mullvad-vpn/test/unit/account-number.spec.ts"
+    },
+    {
+      "operation": "unit-nativescript",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-nativescript",
+      "reason": null,
+      "source": "https://github.com/NativeScript/NativeScript",
+      "revision": "5911fbe4740e816279bce2c34d2ee44bd677ad92",
+      "target": "NativeScript/NativeScript",
+      "task": "packages/core/utils/android-runtime-version.spec.ts"
+    },
+    {
+      "operation": "unit-nextchat",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-nextchat",
+      "reason": null,
+      "source": "https://github.com/ChatGPTNextWeb/NextChat",
+      "revision": "1d3dc331512929a4b1d3e82354e72acce33b5c7a",
+      "target": "ChatGPTNextWeb/NextChat",
+      "task": "test/format-chunks.test.ts"
+    },
+    {
+      "operation": "unit-nocobase",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-nocobase",
+      "reason": null,
+      "source": "https://github.com/nocobase/nocobase",
+      "revision": "af4a7a53fcbd4a89d8f9d2aa543304b1fde7e32a",
+      "target": "nocobase/nocobase",
+      "task": "packages/plugins/app-plugin-scheduler/tests/client-format.test.ts"
+    },
+    {
+      "operation": "unit-nocodb",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-nocodb",
+      "reason": null,
+      "source": "https://github.com/nocodb/nocodb",
+      "revision": "bf74317f660ea4373659ac4591e432eab2e472e1",
+      "target": "nocodb/nocodb",
+      "task": "packages/nocodb-sdk/src/lib/timezoneUtils.spec.ts"
+    },
+    {
+      "operation": "unit-nuxt",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-nuxt",
+      "reason": null,
+      "source": "https://github.com/nuxt/nuxt",
+      "revision": "6769a251d1b4f11e7b5c898862bd575a29d357d5",
+      "target": "nuxt/nuxt",
+      "task": "packages/nuxt/test/prefetch-util.test.ts"
+    },
+    {
+      "operation": "unit-nx",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-nx",
+      "reason": null,
+      "source": "https://github.com/nrwl/nx",
+      "revision": "de268d8545f6f67c8a10efac698b1dcf5dfe80df",
+      "target": "nrwl/nx",
+      "task": "packages/nx/src/utils/json.spec.ts"
+    },
+    {
+      "operation": "unit-open-webui",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-open-webui",
+      "reason": null,
+      "source": "https://github.com/open-webui/open-webui",
+      "revision": "926f826eaef6179c092a936eede6c7363e425975",
+      "target": "open-webui/open-webui",
+      "task": "src/lib/components/workspace/common/versionDiff.test.ts"
+    },
+    {
+      "operation": "unit-openclaw",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-openclaw",
+      "reason": null,
+      "source": "https://github.com/openclaw/openclaw",
+      "revision": "4fd7d7af0e748c882c863b56e3e44e7050974113",
+      "target": "openclaw/openclaw",
+      "task": "src/test-utils/env.test.ts"
+    },
+    {
+      "operation": "unit-outline",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-outline",
+      "reason": null,
+      "source": "https://github.com/outline/outline",
+      "revision": "d3aab08d3d77cb0f2de305034921c0661565692d",
+      "target": "outline/outline",
+      "task": "app/utils/emoji.test.ts"
+    },
+    {
+      "operation": "unit-payload",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-payload",
+      "reason": null,
+      "source": "https://github.com/payloadcms/payload",
+      "revision": "9402c414cfb0b4b863d52a8ad3b5e99bad2025f9",
+      "target": "payloadcms/payload",
+      "task": "packages/payload/src/utilities/unflatten.spec.ts"
+    },
+    {
+      "operation": "unit-picgo",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-picgo",
+      "reason": null,
+      "source": "https://github.com/Molunerfinn/PicGo",
+      "revision": "bf4069bd3bdbec9b33d43e37df6bc91265415d47",
+      "target": "Molunerfinn/PicGo",
+      "task": "src/__tests__/universal/utils/common.spec.ts"
+    },
+    {
+      "operation": "unit-plane",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-plane",
+      "reason": null,
+      "source": "https://github.com/makeplane/plane",
+      "revision": "723bb178f97b87e80a23df9eed134eb1388d7465",
+      "target": "makeplane/plane",
+      "task": "packages/services/src/helpers/url.test.ts"
+    },
+    {
+      "operation": "unit-puppeteer",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-puppeteer",
+      "reason": null,
+      "source": "https://github.com/puppeteer/puppeteer",
+      "revision": "d1ab44e96472b4d1b92b7f2209ad6e9c432d7a4b",
+      "target": "puppeteer/puppeteer",
+      "task": "packages/puppeteer-core/src/util/encoding.test.ts"
+    },
+    {
+      "operation": "unit-quasar",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-quasar",
+      "reason": null,
+      "source": "https://github.com/quasarframework/quasar",
+      "revision": "7de7b9f8fd64848fa64b9dd5cb303ffa05e71f23",
+      "target": "quasarframework/quasar",
+      "task": "ui/src/utils/is/is.test.js"
+    },
+    {
+      "operation": "unit-react-native",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-react-native",
+      "reason": null,
+      "source": "https://github.com/react/react-native",
+      "revision": "51ac72763683923a52bee79686ba2c9ac3338285",
+      "target": "react/react-native",
+      "task": "packages/asset-utils/src/__tests__/AndroidPathUtils-test.js"
+    },
+    {
+      "operation": "unit-refined-github",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-refined-github",
+      "reason": null,
+      "source": "https://github.com/refined-github/refined-github",
+      "revision": "67bd94070b353bf493e905b4c3df6950f73dc39b",
+      "target": "refined-github/refined-github",
+      "task": "source/helpers/feature-utils.test.ts"
+    },
+    {
+      "operation": "unit-responsively-app",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-responsively-app",
+      "reason": null,
+      "source": "https://github.com/responsively-org/responsively-app",
+      "revision": "048d018de294791dab42e628269844dfb6471a0a",
+      "target": "responsively-org/responsively-app",
+      "task": "desktop-app/src/renderer/components/DeviceManager/PreviewSuites/ManageSuitesTool/utils.test.ts"
+    },
+    {
+      "operation": "unit-rocket-chat",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-rocket-chat",
+      "reason": null,
+      "source": "https://github.com/RocketChat/Rocket.Chat",
+      "revision": "d97d125a29c4e8e979b9346ef95dbd73af66a883",
+      "target": "RocketChat/Rocket.Chat",
+      "task": "packages/ui-client/src/lib/dateFormat.spec.ts"
+    },
+    {
+      "operation": "unit-signal-desktop",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-signal-desktop",
+      "reason": null,
+      "source": "https://github.com/signalapp/Signal-Desktop",
+      "revision": "01e59719454fec204b3f7902fb663d68419848c9",
+      "target": "signalapp/Signal-Desktop",
+      "task": "scripts/utils/packFilesByDuration_test.mjs"
+    },
+    {
+      "operation": "unit-sim",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-sim",
+      "reason": null,
+      "source": "https://github.com/simstudioai/sim",
+      "revision": "14d835fa3cb5a1680a6770fc85db25af62456402",
+      "target": "simstudioai/sim",
+      "task": "packages/utils/src/string.test.ts"
+    },
+    {
+      "operation": "unit-storybook",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-storybook",
+      "reason": null,
+      "source": "https://github.com/storybookjs/storybook",
+      "revision": "01e7d8eedaa63e879f6fae366f95ddf659c7d2c1",
+      "target": "storybookjs/storybook",
+      "task": "code/core/src/highlight/utils.test.ts"
+    },
+    {
+      "operation": "unit-strapi",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-strapi",
+      "reason": null,
+      "source": "https://github.com/strapi/strapi",
+      "revision": "a8555e1bded71bd5b33734296c7a83a00bec0e57",
+      "target": "strapi/strapi",
+      "task": "packages/core/utils/src/__tests__/hooks.test.ts"
+    },
+    {
+      "operation": "unit-supabase-docs",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-supabase-docs",
+      "reason": null,
+      "source": "https://github.com/supabase/supabase",
+      "revision": "fa9594b21317f6042c389014d7e797224ba734a9",
+      "target": "supabase/supabase",
+      "task": "apps/docs/lib/partials.utils.test.ts"
+    },
+    {
+      "operation": "unit-superset",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-superset",
+      "reason": null,
+      "source": "https://github.com/apache/superset",
+      "revision": "7a467326dcbf1bcad3bb1ac4aa3453ded1a3500b",
+      "target": "apache/superset",
+      "task": "superset-frontend/src/utils/reducerUtils.test.ts"
+    },
+    {
+      "operation": "unit-tabby",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-tabby",
+      "reason": null,
+      "source": "https://github.com/Eugeny/tabby",
+      "revision": "dc72f059410a5dd51bfd9ca40242abc9d04579ec",
+      "target": "Eugeny/tabby",
+      "task": "tabby-ssh/test/sftpPublish.test.ts"
+    },
+    {
+      "operation": "unit-teable",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-teable",
+      "reason": null,
+      "source": "https://github.com/teableio/teable",
+      "revision": "1997791c012dc4cfc25ff0a0a4e808c2aaec8b8e",
+      "target": "teableio/teable",
+      "task": "packages/core/src/utils/date.spec.ts"
+    },
+    {
+      "operation": "unit-theia",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-theia",
+      "reason": null,
+      "source": "https://github.com/eclipse-theia/theia",
+      "revision": "5e5144f81894b942fae93ec92c5b1048cb70d018",
+      "target": "eclipse-theia/theia",
+      "task": "packages/core/src/common/promise-util.spec.ts"
+    },
+    {
+      "operation": "unit-tooljet",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-tooljet",
+      "reason": null,
+      "source": "https://github.com/ToolJet/ToolJet",
+      "revision": "a439a40429013fa1010081b26efd88d278736ba3",
+      "target": "ToolJet/ToolJet",
+      "task": "frontend/src/AppBuilder/Widgets/Navigation/__tests__/utils.spec.js"
+    },
+    {
+      "operation": "unit-trilium",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-trilium",
+      "reason": null,
+      "source": "https://github.com/TriliumNext/Trilium",
+      "revision": "66abb2a1158bd40d4af1e6ecf9d01a0c52228daa",
+      "target": "TriliumNext/Trilium",
+      "task": "apps/client/src/utils/css-var.spec.ts"
+    },
+    {
+      "operation": "unit-ui",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-ui",
+      "reason": null,
+      "source": "https://github.com/shadcn-ui/ui",
+      "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+      "target": "shadcn-ui/ui",
+      "task": "packages/helpers/src/core/lower.test.ts"
+    },
+    {
+      "operation": "unit-vscode",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-vscode",
+      "reason": null,
+      "source": "https://github.com/microsoft/vscode",
+      "revision": "3559324635beb4b6f039d0f8dbc3dcacea9c0519",
+      "target": "microsoft/vscode",
+      "task": "extensions/copilot/src/util/node/test/anomalyDetection.spec.ts"
+    },
+    {
+      "operation": "unit-vuepress",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-vuepress",
+      "reason": null,
+      "source": "https://github.com/vuejs/vuepress",
+      "revision": "9fb4bb00925d9409e6732118e996411c6a82c85d",
+      "target": "vuejs/vuepress",
+      "task": "packages/@vuepress/shared-utils/__tests__/removeNonCodeWrappedHTML.spec.ts"
+    },
+    {
+      "operation": "unit-webdriverio",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-webdriverio",
+      "reason": null,
+      "source": "https://github.com/webdriverio/webdriverio",
+      "revision": "f50ab796927bf72a9f2fed3a13706b7ba7612ab3",
+      "target": "webdriverio/webdriverio",
+      "task": "packages/wdio-logger/tests/utils.test.ts"
+    },
+    {
+      "operation": "unit-zettlr",
+      "kind": "upstream-unit-subset",
+      "id": "node-unit-zettlr",
+      "reason": null,
+      "source": "https://github.com/Zettlr/Zettlr",
+      "revision": "141c02cf8f1d5560051016724036be59782325bf",
+      "target": "Zettlr/Zettlr",
+      "task": "test/ignore-path.spec.ts"
+    },
+    {
+      "operation": "vite",
+      "kind": "package-proxy",
+      "id": "node-vite",
+      "reason": null,
+      "packages": [
+        "vite@6.1.0"
+      ],
+      "target": "vitejs/vite"
+    },
+    {
+      "operation": "vitepress",
+      "kind": "package-proxy",
+      "id": "node-vitepress",
+      "reason": null,
+      "packages": [
+        "vitepress@1.6.4",
+        "vue@3.5.22"
+      ],
+      "target": "vuejs/vitepress"
+    },
+    {
+      "operation": "vitest",
+      "kind": "package-proxy",
+      "id": "node-vitest",
+      "reason": null,
+      "packages": [
+        "vitest@3.2.4"
+      ],
+      "target": "vitest-dev/vitest"
+    },
+    {
+      "operation": "vue2",
+      "kind": "package-proxy",
+      "id": "node-vue2",
+      "reason": null,
+      "packages": [
+        "vue@2.7.16",
+        "vue-server-renderer@2.7.16"
+      ],
+      "target": "vuejs/vue"
+    },
+    {
+      "operation": "vue3",
+      "kind": "package-proxy",
+      "id": "node-vue3",
+      "reason": null,
+      "packages": [
+        "@vue/compiler-dom@3.5.22"
+      ],
+      "target": "vuejs/core"
+    },
+    {
+      "operation": "webpack",
+      "kind": "package-proxy",
+      "id": "node-webpack",
+      "reason": null,
+      "packages": [
+        "webpack@5.102.1"
+      ],
+      "target": "webpack/webpack"
+    },
+    {
+      "operation": "webui-minifier",
+      "kind": "build-substep",
+      "id": "node-webui-minifier",
+      "reason": null,
+      "source": "https://github.com/chromium/chromium",
+      "revision": "dc29041227b4062bc463237d12e502c54e771130",
+      "target": "chromium/chromium",
+      "task": "Run Chromium WebUI minify_js.js on two upstream JS inputs, byte-compare both results with upstream goldens; developer build step, not browser execution"
+    },
+    {
+      "operation": "yarn",
+      "kind": "package-proxy",
+      "id": "node-yarn",
+      "reason": null,
+      "packages": [
+        "yarn@1.22.22"
+      ],
+      "target": "yarnpkg/yarn"
+    },
+    {
+      "operation": "zy-templates",
+      "kind": "build-substep",
+      "id": "node-zy-templates",
+      "reason": null,
+      "source": "https://github.com/Hunlongyu/ZY-Player",
+      "revision": "68fd0d0c6ae79de3d1a7400a85d704f3717e1140",
+      "target": "Hunlongyu/ZY-Player",
+      "task": "Compile five unchanged application component templates with the upstream lockfile versions of Vue and its template compiler. This is the component code-generation phase, not the failed Electron bundle."
+    }
+  ]
+}
