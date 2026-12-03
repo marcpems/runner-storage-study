@@ -1,0 +1,8 @@
+[
+  {"id":"zlib","cohort":"cpp","source":"https://github.com/madler/zlib.git","revision":"51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf"},
+  {"id":"json-net","cohort":"dotnet","source":"https://github.com/JamesNK/Newtonsoft.Json.git","revision":"0a2e291c0d9c0c7675d445703e51750363a549ef"},
+  {"id":"json-java","cohort":"java","source":"https://github.com/stleary/JSON-java.git","revision":"f9b5587c87aaf02e4a5ed1991d48d6c05993624a"},
+  {"id":"flit-core","cohort":"python","source":"https://github.com/pypa/flit.git","revision":"7cc7d330d38d48ef865c07e5086a917278b19050"},
+  {"id":"ripgrep","cohort":"rust","source":"https://github.com/BurntSushi/ripgrep.git","revision":"4649aa9700619f94cf9c66876e9549d83420e16c"},
+  {"id":"gofumpt","cohort":"go","source":"https://github.com/mvdan/gofumpt.git","revision":"86bffd62437a3c437c0b84d5d5ab244824e762fc"}
+]

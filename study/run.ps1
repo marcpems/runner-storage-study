@@ -6,7 +6,7 @@ $rows = [Collections.Generic.List[object]]::new()
 $result = [ordered]@{
     schema = 1; runner = $env:LABEL; arch = $env:RUNNER_ARCH
     hardware = "$($inventory.cpu)|$($inventory.cores)|$($inventory.memoryGiB)|$($inventory.diskBus)|$($inventory.diskModel)|$($inventory.diskBytes)|$($inventory.image)"
-    host = "$env:GITHUB_RUN_ID-$env:GITHUB_RUN_ATTEMPT-$env:COMPUTERNAME"
+    host = "$env:GITHUB_RUN_ID-$env:GITHUB_RUN_ATTEMPT-$env:SUITE-$env:LABEL-$env:BLOCK-$env:SHARD-$env:COMPUTERNAME"
     block = [int]$env:BLOCK; records = $rows
 }
 $file = Join-Path $repo 'evidence\observations.json'

@@ -51,6 +51,7 @@ jobs:
       SUITE: ${{ inputs.suite }}
       LABEL: ${{ matrix.runner }}
       BLOCK: ${{ matrix.block }}
+      SHARD: ${{ matrix.shard }}
       IDS: ${{ matrix.ids }}
     steps:
       - uses: actions/checkout@v4

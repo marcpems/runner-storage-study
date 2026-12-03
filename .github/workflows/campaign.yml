@@ -37,7 +37,6 @@ jobs:
       - name: Produce report from retained observations
         run: |
           mkdir -p downloaded results
-          python -m pip install 'python-docx==1.2.0'
           python report/analyze.py --input downloaded --output results
           python -m zipfile -c results/observations.zip downloaded
           test -s results/report.docx
