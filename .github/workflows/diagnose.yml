@@ -20,6 +20,8 @@ jobs:
         env: {STUDY_ENVIRONMENT: '${{ runner.environment }}'}
         run: .\study\volumes.ps1
       - shell: pwsh
+        run: .\study\copypath.ps1
+      - shell: pwsh
         run: |
           $ErrorActionPreference='Stop'
           $env:TEMP=$env:TMP=$env:TMPDIR='C:\matched-storage-temp\probe'
