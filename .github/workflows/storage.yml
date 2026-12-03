@@ -1,0 +1,66 @@
+name: Matched Windows build storage
+on:
+  workflow_dispatch:
+    inputs:
+      suite:
+        type: choice
+        options: [probe, node, other]
+        default: probe
+      blocks:
+        type: string
+        default: '2'
+      shards:
+        type: string
+        default: '8'
+      ids:
+        description: Optional comma-separated project IDs
+        type: string
+        default: ''
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - id: plan
+        env:
+          SUITE: ${{ inputs.suite }}
+          BLOCKS: ${{ inputs.blocks }}
+          SHARDS: ${{ inputs.shards }}
+          IDS: ${{ inputs.ids }}
+        run: python study/plan.py
+  run:
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 200
+    env:
+      SUITE: ${{ inputs.suite }}
+      LABEL: ${{ matrix.runner }}
+      BLOCK: ${{ matrix.block }}
+      IDS: ${{ matrix.ids }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - name: Inventory and provision matched data volumes
+        env:
+          STUDY_ENVIRONMENT: ${{ runner.environment }}
+        shell: pwsh
+        run: .\study\volumes.ps1
+      - name: Run crossover
+        if: inputs.suite != 'probe'
+        shell: pwsh
+        run: .\study\run.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: observations-${{ matrix.runner }}-${{ matrix.block }}-${{ matrix.shard }}
+          path: evidence/
+          if-no-files-found: error
