@@ -1,0 +1,28 @@
+name: Stage a shipped Actions runner distribution
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  stage:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [windows-2025, windows-11-arm]
+        block: [0, 1, 2, 3]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
+    env:
+      BLOCK: ${{ matrix.block }}
+      LABEL: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - shell: pwsh
+        env: {STUDY_ENVIRONMENT: '${{ runner.environment }}'}
+        run: .\study\volumes.ps1
+      - shell: pwsh
+        run: .\study\release-stage.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stage-${{ matrix.runner }}-${{ matrix.block }}
+          path: evidence/
