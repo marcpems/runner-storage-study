@@ -5,8 +5,11 @@ param([ValidateSet('prepare','build')][string]$Phase, [string]$Id, [string]$Root
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 $PSNativeCommandUseErrorActionPreference = $false
+$buildTimer = [Diagnostics.Stopwatch]::new()
 function Run([string]$exe, [string[]]$argv) {
-    & $exe @argv
+    if ($Phase -eq 'build') { $buildTimer.Start() }
+    try { & $exe @argv }
+    finally { if ($Phase -eq 'build') { $buildTimer.Stop() } }
     if ($LASTEXITCODE -ne 0) { throw "$exe failed ($LASTEXITCODE): $($argv -join ' ')" }
 }
 function Tool([string]$name) { (Get-Command $name -CommandType Application -ErrorAction Stop | Select-Object -First 1).Source }
@@ -65,7 +68,7 @@ try {
     }
 
     switch ($Id) {
-        'zlib' {
+        'fmt' {
             if ($prep) {
                 $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
                 $vcComponent = if ($osArch -eq 'arm64') { 'ARM64' } else { 'x86.x64' }
@@ -77,13 +80,20 @@ try {
                     default { throw 'Unsupported VS generator' }
                 }
                 $bundled = Join-Path $instance[0].installationPath 'Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe'
-                $tool.cmake = if (Test-Path -LiteralPath $bundled) { $bundled } else { Tool cmake.exe }
+                $candidates = @($bundled, "$env:ProgramFiles\CMake\bin\cmake.exe") + @(Get-Command cmake.exe -All -ErrorAction SilentlyContinue | ForEach-Object Source)
+                foreach ($candidate in $candidates) {
+                    if ($candidate -and (Test-Path -LiteralPath $candidate) -and ((Run $candidate @('--help')) -match [regex]::Escape($generator))) {
+                        $tool.cmake = $candidate
+                        break
+                    }
+                }
+                Require ($tool.ContainsKey('cmake')) "Install CMake with $generator support"
                 Run $tool.cmake @('--version')
                 $platform = if ($osArch -eq 'arm64') { 'ARM64' } else { 'x64' }
-                Run $tool.cmake @('-S','.','-B',$out,'-G',$generator,'-A',$platform,'-T',"host=$platform","-DCMAKE_GENERATOR_INSTANCE=$($instance[0].installationPath)",'-DZLIB_BUILD_EXAMPLES=OFF')
+                Run $tool.cmake @('-S','.','-B',$out,'-G',$generator,'-A',$platform,'-T',"host=$platform","-DCMAKE_GENERATOR_INSTANCE=$($instance[0].installationPath)",'-DBUILD_SHARED_LIBS=OFF','-DFMT_TEST=OFF','-DFMT_DOC=OFF','-DFMT_INSTALL=OFF')
             } else {
-                Run $tool.cmake @('--build',$out,'--config','Release','--target','zlibstatic','--parallel','2')
-                $artifact = "$out\Release\zlibstatic.lib"
+                Run $tool.cmake @('--build',$out,'--config','Release','--target','fmt','--parallel','2')
+                $artifact = "$out\Release\fmt.lib"
             }
         }
         'json-net' {
@@ -101,8 +111,9 @@ try {
                 $info | Out-Host
                 Require (($info -join "`n") -match "(?m)^\s*Architecture:\s*$osArch\s*$") 'Install native .NET SDK 8 or later'
                 Require (([version](Run $tool.dotnet @('--version'))).Major -ge 8) 'Install .NET SDK 8 or later'
-                Set-Content -LiteralPath "$base\nuget.config" -Value '<configuration><packageSources><clear/><add key="nuget.org" value="https://api.nuget.org/v3/index.json"/></packageSources><fallbackPackageFolders><clear/></fallbackPackageFolders></configuration>'
-                Run $tool.dotnet (@('restore',$project,'--configfile',"$base\nuget.config",'--disable-build-servers') + $props)
+                Set-Content -LiteralPath "$base\nuget.config" -Value '<configuration><packageSources><clear/><add key="dotnet-public" value="https://pkgs.dev.azure.com/dnceng/public/_packaging/dotnet-public/nuget/v3/index.json"/></packageSources><fallbackPackageFolders><clear/></fallbackPackageFolders></configuration>'
+                Copy-Item -LiteralPath "$PSScriptRoot\json-net.lock.json" -Destination "$base\packages.lock.json"
+                Run $tool.dotnet (@('restore',$project,'--configfile',"$base\nuget.config",'--disable-build-servers','--locked-mode','--lock-file-path',"$base\packages.lock.json") + $props)
             } else {
                 Run $tool.dotnet (@('build',$project,'--no-restore','--disable-build-servers','-c','Release','-m:2') + $props)
                 $artifact = "$src\Src\Newtonsoft.Json\bin\Release\net6.0\Newtonsoft.Json.dll"
@@ -193,6 +204,10 @@ try {
         @{revision=$rev; arch=$osArch; path=$base; tools=$tool} | ConvertTo-Json | Set-Content -LiteralPath $marker
     } else {
         Require ((Get-Item -LiteralPath $artifact -ErrorAction Stop).Length -gt 0) "Empty artifact: $artifact"
+        if ($env:STUDY_TIMING_FILE) {
+            $seconds = $buildTimer.Elapsed.TotalSeconds.ToString('F9', [Globalization.CultureInfo]::InvariantCulture)
+            [IO.File]::WriteAllText($env:STUDY_TIMING_FILE, $seconds)
+        }
         Write-Host "Built $artifact"
     }
 } finally {

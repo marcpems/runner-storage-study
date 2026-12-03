@@ -1,5 +1,5 @@
 [
-  {"id":"zlib","cohort":"cpp","source":"https://github.com/madler/zlib.git","revision":"51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf"},
+  {"id":"fmt","cohort":"cpp","source":"https://github.com/fmtlib/fmt.git","revision":"123913715afeb8a437e6388b4473fcc4753e1c9a"},
   {"id":"json-net","cohort":"dotnet","source":"https://github.com/JamesNK/Newtonsoft.Json.git","revision":"0a2e291c0d9c0c7675d445703e51750363a549ef"},
   {"id":"json-java","cohort":"java","source":"https://github.com/stleary/JSON-java.git","revision":"f9b5587c87aaf02e4a5ed1991d48d6c05993624a"},
   {"id":"flit-core","cohort":"python","source":"https://github.com/pypa/flit.git","revision":"7cc7d330d38d48ef865c07e5086a917278b19050"},
