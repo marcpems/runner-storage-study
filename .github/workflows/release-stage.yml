@@ -21,6 +21,8 @@ jobs:
         run: .\study\volumes.ps1
       - shell: pwsh
         run: .\study\release-stage.ps1
+      - shell: pwsh
+        run: .\study\copy-shapes.ps1
       - uses: actions/upload-artifact@v4
         if: always()
         with:

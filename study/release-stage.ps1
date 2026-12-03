@@ -29,6 +29,15 @@ foreach($pair in 0..2) {
             [void]$f.CopyTo("$dst\$($f.Name)")
         }
         $elapsed=$clock.Elapsed.TotalSeconds
+        $next="$base\second"
+        $repeat=[Diagnostics.Stopwatch]::StartNew()
+        foreach($part in 'bin','externals'){
+            $type::CopyDirectory("$src\$part","$next\$part.2.338.2",[Threading.CancellationToken]::None)
+        }
+        foreach($f in [IO.DirectoryInfo]::new($src).GetFiles()) {
+            [void]$f.CopyTo("$next\$($f.Name)")
+        }
+        $repeat.Stop()
         $fileCount=0; $bytes=0L; $shared=0L
         foreach($srcFile in [IO.DirectoryInfo]::new($src).EnumerateFiles('*',[IO.SearchOption]::AllDirectories)){
             $relative=[IO.Path]::GetRelativePath($src,$srcFile.FullName) -replace '^(bin|externals)\\','$1.2.338.2\'
@@ -52,7 +61,7 @@ foreach($pair in 0..2) {
                 }
             }
         }
-        $rows+=@{fs=$d;pair=$pair;extract=$extract;stage=$elapsed-$extract;total=$elapsed;bytes=$bytes;files=$fileCount;shared=if($pair -eq 0){$shared}else{$null}}
+        $rows+=@{fs=$d;pair=$pair;extract=$extract;stage=$elapsed-$extract;second=$repeat.Elapsed.TotalSeconds;total=$elapsed;bytes=$bytes;files=$fileCount;shared=if($pair -eq 0){$shared}else{$null}}
         $rows | ConvertTo-Json | Set-Content evidence\stage.json
     }
 }
