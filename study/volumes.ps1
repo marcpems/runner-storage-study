@@ -43,7 +43,9 @@ Resize-Partition -DiskNumber $disk.Number -PartitionNumber $d.PartitionNumber -S
 $types = if (([int]$env:BLOCK % 2) -eq 1) { 'ReFS','NTFS' } else { 'NTFS','ReFS' }
 foreach ($fs in $types) {
     $dir = New-Item -ItemType Directory "$mountRoot\$fs"
-    $p = New-Partition -DiskNumber $disk.Number -Size $size
+    $letter = if ($fs -eq 'NTFS') { 'R' } else { 'S' }
+    if (Get-PSDrive $letter -ErrorAction SilentlyContinue) { throw "Scratch drive letter occupied: $letter" }
+    $p = New-Partition -DiskNumber $disk.Number -Size $size -DriveLetter $letter
     if ($p.IsBoot -or $p.IsSystem -or $p.PartitionNumber -eq $d.PartitionNumber -or
         $p.DiskNumber -ne $disk.Number -or $p.Size -ne $size) { throw 'Unexpected newly allocated partition' }
     $formatted = Format-Volume -Partition $p -FileSystem $fs -AllocationUnitSize 4096 -NewFileSystemLabel "study-$fs" -Confirm:$false
@@ -69,21 +71,17 @@ if ($mp.RealTimeProtectionEnabled) {
     # Mount points can cross the boundary of the hosted image's existing D: exclusion.
     # Mirror that baseline only for our two new scratch volumes, identically in all four cells.
     foreach ($fs in $types) {
-        $path = "$mountRoot\$fs"
-        $part = Get-Partition -DiskNumber $disk.Number | Where-Object { $_.AccessPaths -contains "$path\" }
-        if (@($part).Count -ne 1 -or $part.PartitionNumber -eq $d.PartitionNumber) { throw 'Cannot identify scratch volume' }
+        $letter = if ($fs -eq 'NTFS') { 'R' } else { 'S' }
+        $path = "${letter}:\study"
+        $part = Get-Partition -DriveLetter $letter
+        if ($part.DiskNumber -ne $disk.Number -or $part.PartitionNumber -eq $d.PartitionNumber) { throw 'Cannot identify scratch volume' }
+        $probe = New-Item -ItemType Directory "$path\exclusion-check" -Force
         Add-MpPreference -ExclusionPath $path
-        $probe = New-Item -ItemType Directory "$path\exclusion-check"
-        & $mpcmd.FullName -CheckExclusion -Path $probe.FullName
-        if ($LASTEXITCODE -ne 0) {
-            # Defender canonicalizes mounted folders to volume devices on some images.
-            $letter = if ($fs -eq 'NTFS') { 'R' } else { 'S' }
-            if (Get-PSDrive $letter -ErrorAction SilentlyContinue) { throw "Scratch drive letter occupied: $letter" }
-            $alias = "${letter}:\"
-            Add-PartitionAccessPath -DiskNumber $disk.Number -PartitionNumber $part.PartitionNumber -AccessPath $alias
-            Add-MpPreference -ExclusionPath $alias
+        for ($i=0; $i -lt 12; $i++) {
+            Start-Sleep -Seconds 5
             & $mpcmd.FullName -CheckExclusion -Path $probe.FullName
-            if ($LASTEXITCODE -ne 0) { throw "Could not reproduce the original D: exclusion on $fs" }
+            if ($LASTEXITCODE -eq 0) { break }
         }
+        if ($LASTEXITCODE -ne 0) { throw "Could not reproduce the original D: exclusion on $fs" }
     }
 }

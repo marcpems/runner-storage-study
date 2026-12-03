@@ -13,12 +13,11 @@ $file = Join-Path $repo 'evidence\observations.json'
 $orders = @(@(0,1,3,2),@(1,2,0,3),@(2,3,1,0),@(3,0,2,1))
 $originalTemp = $env:TEMP
 $originalTmp = $env:TMP
-$base = 'D:\matched-storage'
 $cache = 'C:\matched-storage-cache'
 $ctemp = 'C:\matched-storage-temp'
 function Remove-CellDirectory([string]$path) {
-    if ($path -notin @('D:\matched-storage\NTFS\work','D:\matched-storage\ReFS\work',
-            'D:\matched-storage\NTFS\tmp','D:\matched-storage\ReFS\tmp',
+    if ($path -notin @('R:\study\work','S:\study\work',
+            'R:\study\tmp','S:\study\tmp',
             'C:\matched-storage-cache\cell','C:\matched-storage-temp\cell')) {
         throw "Unexpected cleanup path: $path"
     }
@@ -36,8 +35,9 @@ foreach ($id in $env:IDS.Split(',')) {
     foreach ($cell in $order) {
         $fs = if ($cell -lt 2) { 'NTFS' } else { 'ReFS' }
         $temp = if ($cell % 2 -eq 0) { 'C' } else { 'D' }
-        $root = "$base\$fs\work"
-        $tmp = if ($temp -eq 'C') { "$ctemp\cell" } else { "$base\$fs\tmp" }
+        $base = if ($fs -eq 'NTFS') { 'R:\study' } else { 'S:\study' }
+        $root = "$base\work"
+        $tmp = if ($temp -eq 'C') { "$ctemp\cell" } else { "$base\tmp" }
         $cacheRoot = "$cache\cell"
         $row = [ordered]@{ id=$id; cohort=$item[0].cohort; fs=$fs; temp=$temp; order=$rows.Count; status='failed'; seconds=$null }
         try {
