@@ -1,0 +1,51 @@
+name: Public build-storage campaign
+on:
+  workflow_dispatch:
+    inputs:
+      blocks: {type: string, default: '4', description: 'Repeated same-host crossovers per architecture'}
+permissions:
+  contents: read
+jobs:
+  node:
+    uses: ./.github/workflows/storage.yml
+    with:
+      suite: node
+      blocks: ${{ inputs.blocks }}
+      shards: '20'
+  other:
+    uses: ./.github/workflows/storage.yml
+    with:
+      suite: other
+      blocks: ${{ inputs.blocks }}
+      shards: '8'
+  publish:
+    if: always() && !cancelled()
+    needs: [node, other]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      EXPECTED_BLOCKS: ${{ inputs.blocks }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: observations-*
+          path: downloaded
+      - name: Produce report from retained observations
+        run: |
+          mkdir -p downloaded results
+          python -m pip install 'python-docx==1.2.0'
+          python report/analyze.py --input downloaded --output results
+          python -m zipfile -c results/observations.zip downloaded
+          test -s results/report.docx
+      - name: Publish report and evidence
+        env:
+          NODE_STATUS: ${{ needs.node.result }}
+          OTHER_STATUS: ${{ needs.other.result }}
+        run: |
+          gh release create "study-$GITHUB_RUN_ID-attempt-$GITHUB_RUN_ATTEMPT" results/* --target "$GITHUB_SHA" \
+            --title "Windows storage study: run $GITHUB_RUN_ID, attempt $GITHUB_RUN_ATTEMPT" \
+            --notes "Workflow outcomes: Node $NODE_STATUS; other builds $OTHER_STATUS. Use the report's coverage and qualification before citing estimates. [Campaign]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."

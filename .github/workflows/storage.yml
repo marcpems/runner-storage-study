@@ -1,5 +1,11 @@
 name: Matched Windows build storage
 on:
+  workflow_call:
+    inputs:
+      suite: {type: string, required: true}
+      blocks: {type: string, required: true}
+      shards: {type: string, required: true}
+      ids: {type: string, default: ''}
   workflow_dispatch:
     inputs:
       suite:
@@ -61,6 +67,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: observations-${{ matrix.runner }}-${{ matrix.block }}-${{ matrix.shard }}
+          name: observations-${{ inputs.suite }}-${{ matrix.runner }}-${{ matrix.block }}-${{ matrix.shard }}-${{ github.run_attempt }}
           path: evidence/
           if-no-files-found: error

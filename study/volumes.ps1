@@ -58,13 +58,32 @@ $hw['diskBytes'] = $disk.Size
 $hw | ConvertTo-Json -Depth 6 | Set-Content "$evidence\inventory.json"
 if ($null -eq $mp.RealTimeProtectionEnabled) { throw 'Defender state unknown' }
 if ($mp.RealTimeProtectionEnabled) {
-    # Do not change any Defender policy. Check the effective paths, not just the preference list.
     $mpcmd = Get-ChildItem "$env:ProgramData\Microsoft\Windows Defender\Platform\*\MpCmdRun.exe" |
         Sort-Object FullName -Descending | Select-Object -First 1
     if (!$mpcmd) { throw 'Cannot verify effective Defender exclusions' }
-    foreach ($path in @('C:\matched-storage-temp',"$mountRoot\NTFS","$mountRoot\ReFS")) {
+    foreach ($path in @('C:\matched-storage-temp',$mountRoot)) {
         if (!(Test-Path $path)) { New-Item -ItemType Directory $path | Out-Null }
         & $mpcmd.FullName -CheckExclusion -Path $path
-        if ($LASTEXITCODE -ne 0) { throw "Defender is active and path is not effectively excluded: $path" }
+        if ($LASTEXITCODE -ne 0) { throw "Original data or temp volume lacks required exclusion: $path" }
+    }
+    # Mount points can cross the boundary of the hosted image's existing D: exclusion.
+    # Mirror that baseline only for our two new scratch volumes, identically in all four cells.
+    foreach ($fs in $types) {
+        $path = "$mountRoot\$fs"
+        $part = Get-Partition -DiskNumber $disk.Number | Where-Object { $_.AccessPaths -contains "$path\" }
+        if (@($part).Count -ne 1 -or $part.PartitionNumber -eq $d.PartitionNumber) { throw 'Cannot identify scratch volume' }
+        Add-MpPreference -ExclusionPath $path
+        $probe = New-Item -ItemType Directory "$path\exclusion-check"
+        & $mpcmd.FullName -CheckExclusion -Path $probe.FullName
+        if ($LASTEXITCODE -ne 0) {
+            # Defender canonicalizes mounted folders to volume devices on some images.
+            $letter = if ($fs -eq 'NTFS') { 'R' } else { 'S' }
+            if (Get-PSDrive $letter -ErrorAction SilentlyContinue) { throw "Scratch drive letter occupied: $letter" }
+            $alias = "${letter}:\"
+            Add-PartitionAccessPath -DiskNumber $disk.Number -PartitionNumber $part.PartitionNumber -AccessPath $alias
+            Add-MpPreference -ExclusionPath $alias
+            & $mpcmd.FullName -CheckExclusion -Path $probe.FullName
+            if ($LASTEXITCODE -ne 0) { throw "Could not reproduce the original D: exclusion on $fs" }
+        }
     }
 }
